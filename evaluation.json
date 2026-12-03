@@ -1,0 +1,15 @@
+{
+  "train": 3088,
+  "test": 912,
+  "metrics": {
+    "topic_macro_f1": 0.8670105616690147,
+    "sentiment_macro_f1": 0.969921227489928,
+    "priority_macro_f1": 0.9613799300424737,
+    "spam_positive": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "spam_macro_f1": 1.0
+  }
+}
