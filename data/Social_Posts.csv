@@ -1,0 +1,681 @@
+﻿post_id,platform,film_id,related_film_id,publisher_type,author_social_user_id,published_at,post_format,caption,campaign_tag,platform_post_ref
+POST00001,tiktok,FILM001,,brand,,2026-10-02 11:00:00,short_video,Frost & Glow tập 3 dự kiến lên sóng thứ Sáu 09/10 lúc 19:00! Hóng không cả nhà? #FrostGlow,schedule_legacy,synthetic:tiktok:00001
+POST00002,facebook,FILM001,,brand,,2026-10-03 09:30:00,photo,Lịch dự kiến Frost & Glow tập 3: Thứ Sáu ngày 09/10. Nhớ đón xem nhé!,schedule_legacy,synthetic:facebook:00002
+POST00003,tiktok,FILM002,,creator,SOC0002,2026-10-11 21:00:00,short_video,Review Chuyến Xe Cuối: cái kết làm mình đứng hình 😱,review,synthetic:tiktok:00003
+POST00004,youtube,,FILM001|FILM002,creator,SOC0003,2026-10-12 13:00:00,video,Đặt Frost & Glow cạnh Chuyến Xe Cuối: phim nào khiến bạn tò mò hơn?,multi_title,synthetic:youtube:00004
+POST00005,youtube,FILM003,,brand,,2026-10-10 19:00:00,video,Thành Phố Không Ngủ — hậu trường cảnh rượt đuổi,behind_the_scenes,synthetic:youtube:00005
+POST00006,facebook,FILM001,,brand,,2026-10-06 19:00:00,text,ĐÍNH CHÍNH: Frost & Glow tập 3 chuyển sang thứ Bảy 10/10 lúc 19:00. Xin lỗi vì bất tiện!,schedule_update,synthetic:facebook:00006
+POST00007,facebook,FILM017,,brand,,2026-10-02 09:46:51,video,Trailer mới của Đường Chân Trời đây rồi!,review,synthetic:facebook:00007
+POST00008,tiktok,FILM012,,brand,,2026-10-06 04:53:33,short_video,Review không spoiler: Giai Điệu Mưa có đáng xem?,discussion,synthetic:tiktok:00008
+POST00009,youtube,FILM003,,brand,,2026-10-04 13:00:01,text,Review không spoiler: Thành Phố Không Ngủ có đáng xem?,trailer,synthetic:youtube:00009
+POST00010,facebook,FILM022,,brand,,2026-09-02 19:52:04,short_video,Cảnh đáng nhớ nhất trong Dòng Sông Ký Ức là cảnh nào?,review,synthetic:facebook:00010
+POST00011,tiktok,FILM034,,brand,,2026-09-07 10:09:29,photo,Bạn nghĩ gì về Hành Trình Hạt Mầm? Bình luận nha! 🎬,trailer,synthetic:tiktok:00011
+POST00012,youtube,FILM003,,brand,,2026-10-14 05:50:39,video,Review không spoiler: Thành Phố Không Ngủ có đáng xem?,fan_post,synthetic:youtube:00012
+POST00013,facebook,FILM027,,creator,SOC0751,2026-09-05 10:02:03,video,Mọi người chấm Mật Thư Dưới Mưa mấy sao?,discussion,synthetic:facebook:00013
+POST00014,tiktok,FILM031,,brand,,2026-10-23 08:17:49,video,Mọi người chấm Mặt Trăng Trong Ly mấy sao?,highlight,synthetic:tiktok:00014
+POST00015,youtube,,,creator,SOC0414,2026-10-17 15:00:05,photo,Cảnh đáng nhớ nhất trong Những Ngọn Đèn là cảnh nào?,highlight,synthetic:youtube:00015
+POST00016,facebook,,FILM014|FILM014,creator,SOC0286,2026-09-09 10:21:54,short_video,Trailer mới của Bản Đồ Ánh Sáng đây rồi!,review,synthetic:facebook:00016
+POST00017,tiktok,FILM028,,creator,SOC0629,2026-10-09 21:01:15,video,Hôm nay mọi người đang bàn tán về Trạm Dừng Yên Bình nhiều quá 🔥,trailer,synthetic:tiktok:00017
+POST00018,youtube,FILM004,,brand,,2026-10-14 06:10:45,text,Mọi người chấm Nhật Ký Mùa Hạ mấy sao?,fan_post,synthetic:youtube:00018
+POST00019,facebook,FILM003,,creator,SOC0655,2026-10-16 09:37:18,video,Cảnh đáng nhớ nhất trong Thành Phố Không Ngủ là cảnh nào?,highlight,synthetic:facebook:00019
+POST00020,tiktok,FILM001,,brand,,2026-09-24 03:00:00,photo,Bạn nghĩ gì về Frost & Glow? Bình luận nha! 🎬,review,synthetic:tiktok:00020
+POST00021,youtube,FILM002,,brand,,2026-09-19 03:01:16,text,Trailer mới của Chuyến Xe Cuối đây rồi!,trailer,synthetic:youtube:00021
+POST00022,facebook,FILM003,,creator,SOC0157,2026-09-27 23:23:22,short_video,Bạn nghĩ gì về Thành Phố Không Ngủ? Bình luận nha! 🎬,highlight,synthetic:facebook:00022
+POST00023,tiktok,FILM019,,brand,,2026-10-14 22:56:46,photo,Bạn nghĩ gì về Nhà Ga Số Bảy? Bình luận nha! 🎬,fan_post,synthetic:tiktok:00023
+POST00024,youtube,FILM019,,brand,,2026-09-22 17:20:31,video,Bạn nghĩ gì về Nhà Ga Số Bảy? Bình luận nha! 🎬,trailer,synthetic:youtube:00024
+POST00025,facebook,FILM022,,creator,SOC0238,2026-09-07 05:55:33,photo,Review không spoiler: Dòng Sông Ký Ức có đáng xem?,trailer,synthetic:facebook:00025
+POST00026,tiktok,FILM001,,creator,SOC0701,2026-09-24 03:00:00,short_video,Trailer mới của Frost & Glow đây rồi!,trailer,synthetic:tiktok:00026
+POST00027,youtube,FILM025,,brand,,2026-10-10 11:52:33,photo,Bạn nghĩ gì về Bản Tin 0 Giờ? Bình luận nha! 🎬,trailer,synthetic:youtube:00027
+POST00028,facebook,FILM034,,brand,,2026-10-22 17:33:17,text,Mọi người chấm Hành Trình Hạt Mầm mấy sao?,highlight,synthetic:facebook:00028
+POST00029,tiktok,FILM038,,brand,,2026-09-08 03:02:18,short_video,Mọi người chấm Vị Khách Thứ Chín mấy sao?,fan_post,synthetic:tiktok:00029
+POST00030,youtube,FILM010,,brand,,2026-10-12 19:34:54,short_video,Bạn nghĩ gì về Biển Gọi? Bình luận nha! 🎬,highlight,synthetic:youtube:00030
+POST00031,facebook,FILM018,,brand,,2026-10-14 10:27:24,text,Review không spoiler: Mảnh Ghép Xanh có đáng xem?,review,synthetic:facebook:00031
+POST00032,tiktok,FILM013,,brand,,2026-09-19 20:42:17,video,Review không spoiler: Thư Viện Nửa Đêm có đáng xem?,discussion,synthetic:tiktok:00032
+POST00033,youtube,FILM023,,creator,SOC0837,2026-09-04 04:48:24,short_video,Bạn nghĩ gì về Nắng Sau Mưa? Bình luận nha! 🎬,discussion,synthetic:youtube:00033
+POST00034,facebook,FILM009,,brand,,2026-10-11 11:16:26,short_video,Mọi người chấm Mã Số 17 mấy sao?,trailer,synthetic:facebook:00034
+POST00035,tiktok,,FILM006|FILM026,creator,SOC0506,2026-09-30 06:08:04,text,Mọi người chấm Vệt Sao Xa mấy sao?,highlight,synthetic:tiktok:00035
+POST00036,youtube,,FILM010|FILM025,creator,SOC0774,2026-10-06 15:18:48,photo,Trailer mới của Biển Gọi đây rồi!,trailer,synthetic:youtube:00036
+POST00037,facebook,FILM009,,brand,,2026-10-15 23:22:08,short_video,Hôm nay mọi người đang bàn tán về Mã Số 17 nhiều quá 🔥,discussion,synthetic:facebook:00037
+POST00038,tiktok,FILM032,,brand,,2026-09-09 09:56:17,short_video,Review không spoiler: Phía Sau Cánh Cửa có đáng xem?,review,synthetic:tiktok:00038
+POST00039,youtube,FILM001,,creator,SOC0711,2026-10-23 05:35:36,text,Trailer mới của Frost & Glow đây rồi!,highlight,synthetic:youtube:00039
+POST00040,facebook,FILM016,,brand,,2026-10-06 11:35:53,text,Hôm nay mọi người đang bàn tán về Ngày Mai Có Nắng nhiều quá 🔥,highlight,synthetic:facebook:00040
+POST00041,tiktok,FILM008,,brand,,2026-09-24 05:57:53,text,Trailer mới của Tiệm Bánh Ban Mai đây rồi!,fan_post,synthetic:tiktok:00041
+POST00042,youtube,FILM004,,brand,,2026-10-23 08:31:54,text,Cảnh đáng nhớ nhất trong Nhật Ký Mùa Hạ là cảnh nào?,highlight,synthetic:youtube:00042
+POST00043,facebook,FILM024,,creator,SOC0751,2026-10-20 12:52:42,text,Cảnh đáng nhớ nhất trong Bức Tranh Chưa Hoàn Thiện là cảnh nào?,review,synthetic:facebook:00043
+POST00044,tiktok,FILM025,,creator,SOC0824,2026-10-11 09:47:06,short_video,Bạn nghĩ gì về Bản Tin 0 Giờ? Bình luận nha! 🎬,highlight,synthetic:tiktok:00044
+POST00045,youtube,FILM009,,creator,SOC0375,2026-10-22 12:46:27,photo,Mọi người chấm Mã Số 17 mấy sao?,fan_post,synthetic:youtube:00045
+POST00046,facebook,FILM023,,creator,SOC0634,2026-09-06 13:42:33,short_video,Review không spoiler: Nắng Sau Mưa có đáng xem?,highlight,synthetic:facebook:00046
+POST00047,tiktok,FILM007,,creator,SOC0851,2026-10-01 22:55:18,short_video,Trailer mới của Bên Kia Khu Rừng đây rồi!,review,synthetic:tiktok:00047
+POST00048,youtube,FILM021,,creator,SOC0018,2026-10-04 04:33:40,video,Mọi người chấm Tia Chớp Vàng mấy sao?,trailer,synthetic:youtube:00048
+POST00049,facebook,FILM004,,creator,SOC0547,2026-10-05 13:24:08,video,Cảnh đáng nhớ nhất trong Nhật Ký Mùa Hạ là cảnh nào?,fan_post,synthetic:facebook:00049
+POST00050,tiktok,FILM014,,brand,,2026-10-13 14:07:59,photo,Cảnh đáng nhớ nhất trong Bản Đồ Ánh Sáng là cảnh nào?,review,synthetic:tiktok:00050
+POST00051,youtube,FILM019,,creator,SOC0810,2026-10-15 11:59:34,photo,Trailer mới của Nhà Ga Số Bảy đây rồi!,trailer,synthetic:youtube:00051
+POST00052,facebook,FILM011,,creator,SOC0274,2026-10-05 01:18:32,short_video,Trailer mới của Mùa Phố Cũ đây rồi!,fan_post,synthetic:facebook:00052
+POST00053,tiktok,FILM016,,brand,,2026-10-16 15:17:38,video,Cảnh đáng nhớ nhất trong Ngày Mai Có Nắng là cảnh nào?,highlight,synthetic:tiktok:00053
+POST00054,youtube,FILM035,,creator,SOC0873,2026-10-11 08:02:39,photo,Trailer mới của Cuộc Hẹn Sao Băng đây rồi!,discussion,synthetic:youtube:00054
+POST00055,facebook,FILM007,,creator,SOC0073,2026-10-13 02:09:39,video,Bạn nghĩ gì về Bên Kia Khu Rừng? Bình luận nha! 🎬,trailer,synthetic:facebook:00055
+POST00056,tiktok,FILM026,,brand,,2026-10-16 13:05:39,short_video,Trailer mới của Những Ngọn Đèn đây rồi!,fan_post,synthetic:tiktok:00056
+POST00057,youtube,FILM018,,creator,SOC0093,2026-09-08 12:18:34,text,Hôm nay mọi người đang bàn tán về Mảnh Ghép Xanh nhiều quá 🔥,discussion,synthetic:youtube:00057
+POST00058,facebook,FILM003,,creator,SOC0238,2026-09-21 02:15:25,video,Bạn nghĩ gì về Thành Phố Không Ngủ? Bình luận nha! 🎬,fan_post,synthetic:facebook:00058
+POST00059,tiktok,FILM002,,creator,SOC0461,2026-10-15 03:30:03,text,Hôm nay mọi người đang bàn tán về Chuyến Xe Cuối nhiều quá 🔥,fan_post,synthetic:tiktok:00059
+POST00060,youtube,FILM040,,brand,,2026-09-30 18:52:45,short_video,Mọi người chấm Lối Rẽ Ban Chiều mấy sao?,fan_post,synthetic:youtube:00060
+POST00061,facebook,FILM037,,creator,SOC0496,2026-09-22 06:43:50,video,Hôm nay mọi người đang bàn tán về Thành Trì Gió nhiều quá 🔥,discussion,synthetic:facebook:00061
+POST00062,tiktok,,FILM017|FILM030,brand,,2026-09-10 19:32:31,photo,Review không spoiler: Đường Chân Trời có đáng xem?,highlight,synthetic:tiktok:00062
+POST00063,youtube,FILM004,,brand,,2026-10-10 08:42:42,video,Review không spoiler: Nhật Ký Mùa Hạ có đáng xem?,review,synthetic:youtube:00063
+POST00064,facebook,FILM009,,brand,,2026-09-12 02:42:25,video,Bạn nghĩ gì về Mã Số 17? Bình luận nha! 🎬,trailer,synthetic:facebook:00064
+POST00065,tiktok,FILM007,,brand,,2026-10-04 19:28:16,text,Hôm nay mọi người đang bàn tán về Bên Kia Khu Rừng nhiều quá 🔥,discussion,synthetic:tiktok:00065
+POST00066,youtube,FILM002,,brand,,2026-10-01 10:49:03,text,Bạn nghĩ gì về Chuyến Xe Cuối? Bình luận nha! 🎬,review,synthetic:youtube:00066
+POST00067,facebook,FILM001,,brand,,2026-09-24 03:00:00,photo,Cảnh đáng nhớ nhất trong Frost & Glow là cảnh nào?,review,synthetic:facebook:00067
+POST00068,tiktok,FILM034,,brand,,2026-09-21 02:27:53,short_video,Mọi người chấm Hành Trình Hạt Mầm mấy sao?,discussion,synthetic:tiktok:00068
+POST00069,youtube,FILM027,,creator,SOC0735,2026-09-01 17:49:06,short_video,Trailer mới của Mật Thư Dưới Mưa đây rồi!,fan_post,synthetic:youtube:00069
+POST00070,facebook,FILM003,,creator,SOC0136,2026-09-25 23:20:08,short_video,Cảnh đáng nhớ nhất trong Thành Phố Không Ngủ là cảnh nào?,discussion,synthetic:facebook:00070
+POST00071,tiktok,,FILM001|FILM021,creator,SOC0644,2026-10-18 16:00:01,video,Trailer mới của Frost & Glow đây rồi!,fan_post,synthetic:tiktok:00071
+POST00072,youtube,FILM018,,creator,SOC0432,2026-09-27 23:27:29,short_video,Hôm nay mọi người đang bàn tán về Mảnh Ghép Xanh nhiều quá 🔥,discussion,synthetic:youtube:00072
+POST00073,facebook,FILM004,,brand,,2026-10-05 13:24:08,short_video,Bạn nghĩ gì về Nhật Ký Mùa Hạ? Bình luận nha! 🎬,review,synthetic:facebook:00073
+POST00074,tiktok,FILM007,,brand,,2026-09-27 11:26:03,video,Cảnh đáng nhớ nhất trong Bên Kia Khu Rừng là cảnh nào?,review,synthetic:tiktok:00074
+POST00075,youtube,FILM010,,creator,SOC0435,2026-09-19 16:06:20,short_video,Trailer mới của Biển Gọi đây rồi!,discussion,synthetic:youtube:00075
+POST00076,facebook,FILM004,,creator,SOC0055,2026-10-23 06:06:34,short_video,Bạn nghĩ gì về Nhật Ký Mùa Hạ? Bình luận nha! 🎬,discussion,synthetic:facebook:00076
+POST00077,tiktok,FILM028,,brand,,2026-09-19 14:03:07,photo,Mọi người chấm Trạm Dừng Yên Bình mấy sao?,review,synthetic:tiktok:00077
+POST00078,youtube,FILM004,,creator,SOC0243,2026-10-07 12:00:23,text,Hôm nay mọi người đang bàn tán về Nhật Ký Mùa Hạ nhiều quá 🔥,discussion,synthetic:youtube:00078
+POST00079,facebook,FILM019,,brand,,2026-10-05 10:23:42,video,Bạn nghĩ gì về Nhà Ga Số Bảy? Bình luận nha! 🎬,highlight,synthetic:facebook:00079
+POST00080,tiktok,FILM014,,brand,,2026-09-06 03:58:37,text,Trailer mới của Bản Đồ Ánh Sáng đây rồi!,review,synthetic:tiktok:00080
+POST00081,youtube,FILM005,,creator,SOC0894,2026-09-05 14:08:54,short_video,Trailer mới của Cửa Sổ Tháng Mười đây rồi!,trailer,synthetic:youtube:00081
+POST00082,facebook,FILM008,,brand,,2026-09-19 21:07:46,photo,Cảnh đáng nhớ nhất trong Tiệm Bánh Ban Mai là cảnh nào?,trailer,synthetic:facebook:00082
+POST00083,tiktok,FILM016,,brand,,2026-09-20 12:50:42,short_video,Review không spoiler: Ngày Mai Có Nắng có đáng xem?,fan_post,synthetic:tiktok:00083
+POST00084,youtube,FILM005,,brand,,2026-10-19 15:57:25,short_video,Mọi người chấm Cửa Sổ Tháng Mười mấy sao?,fan_post,synthetic:youtube:00084
+POST00085,facebook,FILM006,,brand,,2026-10-03 06:50:21,photo,Review không spoiler: Vệt Sao Xa có đáng xem?,fan_post,synthetic:facebook:00085
+POST00086,tiktok,FILM033,,creator,SOC0128,2026-09-29 18:04:13,short_video,Bạn nghĩ gì về Vòng Tròn Thứ Hai? Bình luận nha! 🎬,discussion,synthetic:tiktok:00086
+POST00087,youtube,FILM004,,creator,SOC0369,2026-10-13 13:36:43,photo,Trailer mới của Nhật Ký Mùa Hạ đây rồi!,discussion,synthetic:youtube:00087
+POST00088,facebook,FILM027,,creator,SOC0796,2026-09-23 06:09:21,short_video,Review không spoiler: Mật Thư Dưới Mưa có đáng xem?,discussion,synthetic:facebook:00088
+POST00089,tiktok,FILM008,,creator,SOC0497,2026-10-04 20:18:20,text,Review không spoiler: Tiệm Bánh Ban Mai có đáng xem?,fan_post,synthetic:tiktok:00089
+POST00090,youtube,,FILM034|FILM035,brand,,2026-10-15 13:30:20,text,Bạn nghĩ gì về Hành Trình Hạt Mầm? Bình luận nha! 🎬,discussion,synthetic:youtube:00090
+POST00091,facebook,FILM034,,brand,,2026-09-06 16:38:25,text,Review không spoiler: Hành Trình Hạt Mầm có đáng xem?,highlight,synthetic:facebook:00091
+POST00092,tiktok,FILM001,,brand,,2026-09-24 03:00:00,video,Mọi người chấm Frost & Glow mấy sao?,trailer,synthetic:tiktok:00092
+POST00093,youtube,,,creator,SOC0552,2026-10-02 04:51:23,short_video,Cảnh đáng nhớ nhất trong Frost & Glow là cảnh nào?,highlight,synthetic:youtube:00093
+POST00094,facebook,FILM032,,brand,,2026-09-12 06:18:08,short_video,Trailer mới của Phía Sau Cánh Cửa đây rồi!,trailer,synthetic:facebook:00094
+POST00095,tiktok,FILM013,,creator,SOC0554,2026-09-07 13:14:40,photo,Review không spoiler: Thư Viện Nửa Đêm có đáng xem?,discussion,synthetic:tiktok:00095
+POST00096,youtube,FILM020,,creator,SOC0483,2026-09-30 20:05:06,video,Review không spoiler: Hành Tinh Ngủ Quên có đáng xem?,trailer,synthetic:youtube:00096
+POST00097,facebook,FILM035,,brand,,2026-10-01 06:52:54,video,Bạn nghĩ gì về Cuộc Hẹn Sao Băng? Bình luận nha! 🎬,highlight,synthetic:facebook:00097
+POST00098,tiktok,FILM021,,creator,SOC0341,2026-09-28 18:45:36,short_video,Trailer mới của Tia Chớp Vàng đây rồi!,highlight,synthetic:tiktok:00098
+POST00099,youtube,FILM030,,brand,,2026-10-11 16:29:05,video,Review không spoiler: Khoảnh Khắc Đầu Tiên có đáng xem?,discussion,synthetic:youtube:00099
+POST00100,facebook,FILM026,,brand,,2026-09-17 19:38:22,photo,Trailer mới của Những Ngọn Đèn đây rồi!,trailer,synthetic:facebook:00100
+POST00101,tiktok,FILM006,,brand,,2026-10-12 16:52:46,short_video,Review không spoiler: Vệt Sao Xa có đáng xem?,review,synthetic:tiktok:00101
+POST00102,youtube,FILM010,,brand,,2026-10-11 23:50:21,short_video,Mọi người chấm Biển Gọi mấy sao?,highlight,synthetic:youtube:00102
+POST00103,facebook,FILM023,,brand,,2026-09-20 00:47:29,short_video,Bạn nghĩ gì về Nắng Sau Mưa? Bình luận nha! 🎬,discussion,synthetic:facebook:00103
+POST00104,tiktok,FILM034,,brand,,2026-10-22 15:13:24,short_video,Trailer mới của Hành Trình Hạt Mầm đây rồi!,fan_post,synthetic:tiktok:00104
+POST00105,youtube,FILM007,,brand,,2026-10-06 07:58:02,short_video,Hôm nay mọi người đang bàn tán về Bên Kia Khu Rừng nhiều quá 🔥,highlight,synthetic:youtube:00105
+POST00106,facebook,FILM002,,brand,,2026-09-11 15:50:23,video,Hôm nay mọi người đang bàn tán về Chuyến Xe Cuối nhiều quá 🔥,discussion,synthetic:facebook:00106
+POST00107,tiktok,FILM024,,brand,,2026-10-02 17:30:20,text,Bạn nghĩ gì về Bức Tranh Chưa Hoàn Thiện? Bình luận nha! 🎬,trailer,synthetic:tiktok:00107
+POST00108,youtube,FILM008,,creator,SOC0138,2026-10-07 06:51:02,video,Bạn nghĩ gì về Tiệm Bánh Ban Mai? Bình luận nha! 🎬,discussion,synthetic:youtube:00108
+POST00109,facebook,FILM037,,creator,SOC0169,2026-10-20 10:19:56,text,Review không spoiler: Thành Trì Gió có đáng xem?,trailer,synthetic:facebook:00109
+POST00110,tiktok,FILM018,,creator,SOC0284,2026-09-27 23:52:16,short_video,Mọi người chấm Mảnh Ghép Xanh mấy sao?,discussion,synthetic:tiktok:00110
+POST00111,youtube,FILM015,,brand,,2026-09-14 19:03:51,short_video,Bạn nghĩ gì về Bầu Trời Lặng? Bình luận nha! 🎬,trailer,synthetic:youtube:00111
+POST00112,facebook,,FILM034|FILM011,brand,,2026-10-02 15:33:43,short_video,Trailer mới của Hành Trình Hạt Mầm đây rồi!,trailer,synthetic:facebook:00112
+POST00113,tiktok,FILM001,,brand,,2026-09-24 03:00:00,short_video,Trailer mới của Frost & Glow đây rồi!,fan_post,synthetic:tiktok:00113
+POST00114,youtube,FILM001,,creator,SOC0609,2026-10-12 16:37:11,text,Bạn nghĩ gì về Frost & Glow? Bình luận nha! 🎬,trailer,synthetic:youtube:00114
+POST00115,facebook,FILM019,,creator,SOC0583,2026-09-22 06:13:02,photo,Review không spoiler: Nhà Ga Số Bảy có đáng xem?,trailer,synthetic:facebook:00115
+POST00116,tiktok,FILM009,,creator,SOC0158,2026-09-12 02:42:25,short_video,Hôm nay mọi người đang bàn tán về Mã Số 17 nhiều quá 🔥,review,synthetic:tiktok:00116
+POST00117,youtube,FILM040,,creator,SOC0894,2026-10-17 21:51:05,short_video,Trailer mới của Lối Rẽ Ban Chiều đây rồi!,trailer,synthetic:youtube:00117
+POST00118,facebook,FILM001,,brand,,2026-10-10 16:16:31,video,Hôm nay mọi người đang bàn tán về Frost & Glow nhiều quá 🔥,trailer,synthetic:facebook:00118
+POST00119,tiktok,FILM012,,creator,SOC0800,2026-10-14 23:10:50,short_video,Hôm nay mọi người đang bàn tán về Giai Điệu Mưa nhiều quá 🔥,fan_post,synthetic:tiktok:00119
+POST00120,youtube,FILM018,,brand,,2026-09-01 22:28:33,text,Mọi người chấm Mảnh Ghép Xanh mấy sao?,fan_post,synthetic:youtube:00120
+POST00121,facebook,FILM007,,creator,SOC0838,2026-09-27 11:26:03,video,Trailer mới của Bên Kia Khu Rừng đây rồi!,highlight,synthetic:facebook:00121
+POST00122,tiktok,FILM003,,creator,SOC0005,2026-10-06 20:25:44,video,Review không spoiler: Thành Phố Không Ngủ có đáng xem?,fan_post,synthetic:tiktok:00122
+POST00123,youtube,FILM022,,creator,SOC0162,2026-09-28 11:53:30,video,Bạn nghĩ gì về Dòng Sông Ký Ức? Bình luận nha! 🎬,trailer,synthetic:youtube:00123
+POST00124,facebook,FILM020,,brand,,2026-09-30 06:49:35,short_video,Review không spoiler: Hành Tinh Ngủ Quên có đáng xem?,discussion,synthetic:facebook:00124
+POST00125,tiktok,FILM027,,creator,SOC0164,2026-10-07 18:08:20,text,Trailer mới của Mật Thư Dưới Mưa đây rồi!,review,synthetic:tiktok:00125
+POST00126,youtube,FILM003,,creator,SOC0585,2026-10-23 01:24:29,text,Bạn nghĩ gì về Thành Phố Không Ngủ? Bình luận nha! 🎬,fan_post,synthetic:youtube:00126
+POST00127,facebook,FILM002,,creator,SOC0739,2026-09-19 18:44:44,video,Cảnh đáng nhớ nhất trong Chuyến Xe Cuối là cảnh nào?,discussion,synthetic:facebook:00127
+POST00128,tiktok,FILM013,,brand,,2026-10-21 15:54:32,video,Bạn nghĩ gì về Thư Viện Nửa Đêm? Bình luận nha! 🎬,discussion,synthetic:tiktok:00128
+POST00129,youtube,FILM021,,brand,,2026-09-21 21:33:10,video,Mọi người chấm Tia Chớp Vàng mấy sao?,fan_post,synthetic:youtube:00129
+POST00130,facebook,FILM001,,creator,SOC0448,2026-10-03 02:47:53,video,Cảnh đáng nhớ nhất trong Frost & Glow là cảnh nào?,discussion,synthetic:facebook:00130
+POST00131,tiktok,FILM023,,creator,SOC0425,2026-09-16 09:04:47,photo,Bạn nghĩ gì về Nắng Sau Mưa? Bình luận nha! 🎬,review,synthetic:tiktok:00131
+POST00132,youtube,FILM014,,brand,,2026-10-17 18:15:35,text,Trailer mới của Bản Đồ Ánh Sáng đây rồi!,fan_post,synthetic:youtube:00132
+POST00133,facebook,FILM013,,brand,,2026-10-13 06:31:42,video,Bạn nghĩ gì về Thư Viện Nửa Đêm? Bình luận nha! 🎬,fan_post,synthetic:facebook:00133
+POST00134,tiktok,FILM029,,brand,,2026-09-03 06:06:25,video,Trailer mới của Bình Minh Trên Cát đây rồi!,fan_post,synthetic:tiktok:00134
+POST00135,youtube,FILM032,,creator,SOC0132,2026-10-07 01:12:36,text,Cảnh đáng nhớ nhất trong Phía Sau Cánh Cửa là cảnh nào?,fan_post,synthetic:youtube:00135
+POST00136,facebook,FILM039,,creator,SOC0559,2026-09-28 10:03:10,text,Trailer mới của Sắc Màu Quê Hương đây rồi!,fan_post,synthetic:facebook:00136
+POST00137,tiktok,FILM005,,creator,SOC0083,2026-10-19 12:23:53,short_video,Hôm nay mọi người đang bàn tán về Cửa Sổ Tháng Mười nhiều quá 🔥,fan_post,synthetic:tiktok:00137
+POST00138,youtube,FILM002,,creator,SOC0534,2026-10-01 01:43:41,short_video,Mọi người chấm Chuyến Xe Cuối mấy sao?,review,synthetic:youtube:00138
+POST00139,facebook,FILM034,,creator,SOC0073,2026-10-23 14:14:11,video,Hôm nay mọi người đang bàn tán về Hành Trình Hạt Mầm nhiều quá 🔥,review,synthetic:facebook:00139
+POST00140,tiktok,FILM018,,brand,,2026-10-19 21:43:30,photo,Bạn nghĩ gì về Mảnh Ghép Xanh? Bình luận nha! 🎬,trailer,synthetic:tiktok:00140
+POST00141,youtube,FILM010,,creator,SOC0279,2026-10-19 14:24:13,photo,Review không spoiler: Biển Gọi có đáng xem?,trailer,synthetic:youtube:00141
+POST00142,facebook,FILM039,,brand,,2026-09-28 10:03:10,short_video,Bạn nghĩ gì về Sắc Màu Quê Hương? Bình luận nha! 🎬,trailer,synthetic:facebook:00142
+POST00143,tiktok,FILM001,,brand,,2026-10-07 02:42:16,video,Review không spoiler: Frost & Glow có đáng xem?,trailer,synthetic:tiktok:00143
+POST00144,youtube,FILM037,,brand,,2026-10-19 10:51:54,video,Bạn nghĩ gì về Thành Trì Gió? Bình luận nha! 🎬,trailer,synthetic:youtube:00144
+POST00145,facebook,FILM001,,brand,,2026-09-24 03:00:00,text,Hôm nay mọi người đang bàn tán về Frost & Glow nhiều quá 🔥,fan_post,synthetic:facebook:00145
+POST00146,tiktok,FILM028,,creator,SOC0305,2026-10-21 18:31:35,photo,Review không spoiler: Trạm Dừng Yên Bình có đáng xem?,review,synthetic:tiktok:00146
+POST00147,youtube,FILM007,,creator,SOC0027,2026-10-12 10:13:27,video,Mọi người chấm Bên Kia Khu Rừng mấy sao?,fan_post,synthetic:youtube:00147
+POST00148,facebook,FILM037,,creator,SOC0817,2026-10-23 00:33:43,short_video,Hôm nay mọi người đang bàn tán về Thành Trì Gió nhiều quá 🔥,trailer,synthetic:facebook:00148
+POST00149,tiktok,FILM017,,brand,,2026-09-18 21:48:28,video,Mọi người chấm Đường Chân Trời mấy sao?,trailer,synthetic:tiktok:00149
+POST00150,youtube,FILM014,,brand,,2026-09-09 03:27:24,text,Bạn nghĩ gì về Bản Đồ Ánh Sáng? Bình luận nha! 🎬,discussion,synthetic:youtube:00150
+POST00151,facebook,FILM030,,brand,,2026-09-26 07:11:02,short_video,Cảnh đáng nhớ nhất trong Khoảnh Khắc Đầu Tiên là cảnh nào?,review,synthetic:facebook:00151
+POST00152,tiktok,FILM032,,creator,SOC0419,2026-10-17 18:54:34,photo,Bạn nghĩ gì về Phía Sau Cánh Cửa? Bình luận nha! 🎬,fan_post,synthetic:tiktok:00152
+POST00153,youtube,FILM011,,creator,SOC0078,2026-10-04 23:00:56,text,Cảnh đáng nhớ nhất trong Mùa Phố Cũ là cảnh nào?,discussion,synthetic:youtube:00153
+POST00154,facebook,,FILM031|FILM001,creator,SOC0676,2026-09-17 15:55:01,video,Hôm nay mọi người đang bàn tán về Mặt Trăng Trong Ly nhiều quá 🔥,review,synthetic:facebook:00154
+POST00155,tiktok,,,brand,,2026-10-16 13:50:34,text,Trailer mới của Chuyến Xe Cuối đây rồi!,highlight,synthetic:tiktok:00155
+POST00156,youtube,FILM001,,brand,,2026-10-04 01:29:29,short_video,Mọi người chấm Frost & Glow mấy sao?,highlight,synthetic:youtube:00156
+POST00157,facebook,FILM040,,brand,,2026-10-13 11:25:24,video,Review không spoiler: Lối Rẽ Ban Chiều có đáng xem?,discussion,synthetic:facebook:00157
+POST00158,tiktok,FILM010,,brand,,2026-10-02 14:02:04,text,Review không spoiler: Biển Gọi có đáng xem?,fan_post,synthetic:tiktok:00158
+POST00159,youtube,FILM003,,creator,SOC0075,2026-10-12 06:10:42,short_video,Bạn nghĩ gì về Thành Phố Không Ngủ? Bình luận nha! 🎬,discussion,synthetic:youtube:00159
+POST00160,facebook,FILM033,,brand,,2026-09-01 05:38:42,video,Trailer mới của Vòng Tròn Thứ Hai đây rồi!,review,synthetic:facebook:00160
+POST00161,tiktok,FILM024,,creator,SOC0419,2026-10-01 22:16:05,short_video,Mọi người chấm Bức Tranh Chưa Hoàn Thiện mấy sao?,discussion,synthetic:tiktok:00161
+POST00162,youtube,,,brand,,2026-10-06 21:33:53,video,Cảnh đáng nhớ nhất trong Bầu Trời Lặng là cảnh nào?,discussion,synthetic:youtube:00162
+POST00163,facebook,FILM018,,creator,SOC0730,2026-10-13 00:23:00,video,Trailer mới của Mảnh Ghép Xanh đây rồi!,trailer,synthetic:facebook:00163
+POST00164,tiktok,FILM013,,brand,,2026-09-21 02:13:36,video,Hôm nay mọi người đang bàn tán về Thư Viện Nửa Đêm nhiều quá 🔥,highlight,synthetic:tiktok:00164
+POST00165,youtube,FILM023,,creator,SOC0900,2026-09-07 16:15:40,text,Bạn nghĩ gì về Nắng Sau Mưa? Bình luận nha! 🎬,highlight,synthetic:youtube:00165
+POST00166,facebook,FILM002,,creator,SOC0061,2026-10-23 17:38:27,video,Bạn nghĩ gì về Chuyến Xe Cuối? Bình luận nha! 🎬,trailer,synthetic:facebook:00166
+POST00167,tiktok,FILM026,,brand,,2026-10-14 02:41:50,photo,Mọi người chấm Những Ngọn Đèn mấy sao?,highlight,synthetic:tiktok:00167
+POST00168,youtube,FILM038,,brand,,2026-09-23 01:28:20,text,Cảnh đáng nhớ nhất trong Vị Khách Thứ Chín là cảnh nào?,fan_post,synthetic:youtube:00168
+POST00169,facebook,FILM002,,creator,SOC0871,2026-09-28 19:16:43,photo,Mọi người chấm Chuyến Xe Cuối mấy sao?,fan_post,synthetic:facebook:00169
+POST00170,tiktok,FILM001,,brand,,2026-10-24 15:47:21,short_video,Review không spoiler: Frost & Glow có đáng xem?,discussion,synthetic:tiktok:00170
+POST00171,youtube,FILM016,,creator,SOC0081,2026-09-30 19:18:33,video,Trailer mới của Ngày Mai Có Nắng đây rồi!,highlight,synthetic:youtube:00171
+POST00172,facebook,FILM001,,brand,,2026-10-24 04:52:36,text,Hôm nay mọi người đang bàn tán về Frost & Glow nhiều quá 🔥,highlight,synthetic:facebook:00172
+POST00173,tiktok,FILM037,,creator,SOC0437,2026-10-13 01:38:33,photo,Mọi người chấm Thành Trì Gió mấy sao?,trailer,synthetic:tiktok:00173
+POST00174,youtube,FILM013,,creator,SOC0075,2026-09-25 12:39:16,photo,Hôm nay mọi người đang bàn tán về Thư Viện Nửa Đêm nhiều quá 🔥,highlight,synthetic:youtube:00174
+POST00175,facebook,FILM015,,brand,,2026-09-09 13:31:42,video,Bạn nghĩ gì về Bầu Trời Lặng? Bình luận nha! 🎬,review,synthetic:facebook:00175
+POST00176,tiktok,FILM001,,creator,SOC0662,2026-10-01 12:36:18,photo,Mọi người chấm Frost & Glow mấy sao?,fan_post,synthetic:tiktok:00176
+POST00177,youtube,FILM033,,brand,,2026-10-23 23:17:09,short_video,Trailer mới của Vòng Tròn Thứ Hai đây rồi!,highlight,synthetic:youtube:00177
+POST00178,facebook,FILM019,,creator,SOC0079,2026-10-21 17:16:36,short_video,Cảnh đáng nhớ nhất trong Nhà Ga Số Bảy là cảnh nào?,trailer,synthetic:facebook:00178
+POST00179,tiktok,FILM006,,brand,,2026-10-05 16:29:21,video,Cảnh đáng nhớ nhất trong Vệt Sao Xa là cảnh nào?,highlight,synthetic:tiktok:00179
+POST00180,youtube,FILM018,,brand,,2026-10-23 08:28:59,photo,Hôm nay mọi người đang bàn tán về Mảnh Ghép Xanh nhiều quá 🔥,trailer,synthetic:youtube:00180
+POST00181,facebook,FILM041,,brand,,2026-09-01 08:00:00,video,Cùng xem trailer của Bức thư Bến Mây.,highlight,synthetic:facebook:00181
+POST00182,tiktok,FILM042,,brand,,2026-09-02 08:00:00,video,Cùng xem trailer của Bức thư Xóm Cát.,highlight,synthetic:tiktok:00182
+POST00183,youtube,FILM043,,brand,,2026-09-03 08:00:00,video,Cùng bàn về Bức thư Phố Gốm.,highlight,synthetic:youtube:00183
+POST00184,facebook,FILM044,,brand,,2026-09-04 08:00:00,video,Cùng bàn về Bức thư Đồi Chè.,highlight,synthetic:facebook:00184
+POST00185,tiktok,FILM045,,brand,,2026-09-05 08:00:00,video,Cùng xem trailer của Bức thư Làng Lụa.,highlight,synthetic:tiktok:00185
+POST00186,youtube,FILM046,,brand,,2026-09-06 08:00:00,video,Mời bạn xem trích đoạn từ Bức thư Bãi Sậy.,highlight,synthetic:youtube:00186
+POST00187,facebook,FILM047,,brand,,2026-09-07 08:00:00,video,Cùng bàn về Bức thư Cồn Xanh.,highlight,synthetic:facebook:00187
+POST00188,tiktok,FILM048,,brand,,2026-09-09 19:00:00,video,Cùng xem trailer của Bức thư Thung Mơ.,highlight,synthetic:tiktok:00188
+POST00189,youtube,FILM049,,brand,,2026-09-09 08:00:00,video,Cùng xem trailer của Bức thư Đảo Ngọc.,highlight,synthetic:youtube:00189
+POST00190,facebook,FILM050,,brand,,2026-09-10 08:00:00,video,Mời bạn xem trích đoạn từ Bức thư Vườn Cau.,highlight,synthetic:facebook:00190
+POST00191,tiktok,FILM051,,brand,,2026-09-11 08:00:00,video,Cùng bàn về Bức thư Cửa Lạch.,highlight,synthetic:tiktok:00191
+POST00192,youtube,FILM052,,brand,,2026-09-12 08:00:00,video,Cùng bàn về Bức thư Bến Đá.,highlight,synthetic:youtube:00192
+POST00193,facebook,FILM053,,brand,,2026-09-13 08:00:00,video,Mời bạn xem trích đoạn từ Bức thư Dốc Gió.,highlight,synthetic:facebook:00193
+POST00194,tiktok,FILM054,,brand,,2026-09-14 08:00:00,video,Cùng bàn về Bức thư Rạch Dừa.,highlight,synthetic:tiktok:00194
+POST00195,youtube,FILM055,,brand,,2026-09-15 08:00:00,video,Cùng bàn về Bức thư Đầm Sen.,highlight,synthetic:youtube:00195
+POST00196,facebook,FILM056,,brand,,2026-09-16 08:00:00,video,Cùng bàn về Bức thư Suối Bạc.,highlight,synthetic:facebook:00196
+POST00197,tiktok,FILM057,,brand,,2026-09-17 08:00:00,video,Cùng bàn về Bức thư Xóm Chài.,highlight,synthetic:tiktok:00197
+POST00198,youtube,FILM058,,brand,,2026-09-18 08:00:00,video,Cùng bàn về Bức thư Đồi Thông.,highlight,synthetic:youtube:00198
+POST00199,facebook,FILM059,,brand,,2026-09-19 08:00:00,video,Mời bạn xem trích đoạn từ Bức thư Cồn Mận.,highlight,synthetic:facebook:00199
+POST00200,tiktok,FILM060,,brand,,2026-09-20 08:00:00,video,Mời bạn xem trích đoạn từ Bức thư Vịnh Trăng.,highlight,synthetic:tiktok:00200
+POST00201,youtube,FILM061,,brand,,2026-09-21 08:00:00,video,Cùng bàn về Lời hẹn Bến Mây.,highlight,synthetic:youtube:00201
+POST00202,facebook,FILM062,,brand,,2026-09-01 08:00:00,video,Mời bạn xem trích đoạn từ Lời hẹn Xóm Cát.,highlight,synthetic:facebook:00202
+POST00203,tiktok,FILM063,,brand,,2026-09-02 08:00:00,video,Mời bạn xem trích đoạn từ Lời hẹn Phố Gốm.,highlight,synthetic:tiktok:00203
+POST00204,youtube,FILM064,,brand,,2026-09-03 08:00:00,video,Mời bạn xem trích đoạn từ Lời hẹn Đồi Chè.,highlight,synthetic:youtube:00204
+POST00205,facebook,FILM065,,brand,,2026-09-04 19:00:00,video,Cùng bàn về Lời hẹn Làng Lụa.,highlight,synthetic:facebook:00205
+POST00206,tiktok,FILM066,,brand,,2026-09-05 08:00:00,video,Cùng bàn về Lời hẹn Bãi Sậy.,highlight,synthetic:tiktok:00206
+POST00207,youtube,FILM067,,brand,,2026-09-06 08:00:00,video,Cùng bàn về Lời hẹn Cồn Xanh.,highlight,synthetic:youtube:00207
+POST00208,facebook,FILM068,,brand,,2026-09-07 08:00:00,video,Cùng bàn về Lời hẹn Thung Mơ.,highlight,synthetic:facebook:00208
+POST00209,tiktok,FILM069,,brand,,2026-09-08 08:00:00,video,Cùng bàn về Lời hẹn Đảo Ngọc.,highlight,synthetic:tiktok:00209
+POST00210,youtube,FILM070,,brand,,2026-09-09 08:00:00,video,Cùng xem trailer của Lời hẹn Vườn Cau.,highlight,synthetic:youtube:00210
+POST00211,facebook,FILM071,,brand,,2026-09-10 08:00:00,video,Cùng bàn về Lời hẹn Cửa Lạch.,highlight,synthetic:facebook:00211
+POST00212,tiktok,FILM072,,brand,,2026-09-11 08:00:00,video,Cùng xem trailer của Lời hẹn Bến Đá.,highlight,synthetic:tiktok:00212
+POST00213,youtube,FILM073,,brand,,2026-09-12 08:00:00,video,Mời bạn xem trích đoạn từ Lời hẹn Dốc Gió.,highlight,synthetic:youtube:00213
+POST00214,facebook,FILM074,,brand,,2026-09-13 08:00:00,video,Cùng bàn về Lời hẹn Rạch Dừa.,highlight,synthetic:facebook:00214
+POST00215,tiktok,FILM075,,brand,,2026-09-14 08:00:00,video,Cùng bàn về Lời hẹn Đầm Sen.,highlight,synthetic:tiktok:00215
+POST00216,youtube,FILM076,,brand,,2026-09-15 08:00:00,video,Cùng bàn về Lời hẹn Suối Bạc.,highlight,synthetic:youtube:00216
+POST00217,facebook,FILM077,,brand,,2026-09-16 08:00:00,video,Cùng bàn về Lời hẹn Xóm Chài.,highlight,synthetic:facebook:00217
+POST00218,tiktok,FILM078,,brand,,2026-09-17 08:00:00,video,Cùng xem trailer của Lời hẹn Đồi Thông.,highlight,synthetic:tiktok:00218
+POST00219,youtube,FILM079,,brand,,2026-09-18 08:00:00,video,Cùng xem trailer của Lời hẹn Cồn Mận.,highlight,synthetic:youtube:00219
+POST00220,facebook,FILM080,,brand,,2026-09-19 08:00:00,video,Cùng xem trailer của Lời hẹn Vịnh Trăng.,highlight,synthetic:facebook:00220
+POST00221,tiktok,FILM081,,brand,,2026-09-20 08:00:00,video,Cùng bàn về Mùa nước Bến Mây.,highlight,synthetic:tiktok:00221
+POST00222,youtube,FILM082,,brand,,2026-09-21 08:00:00,video,Cùng xem trailer của Mùa nước Xóm Cát.,highlight,synthetic:youtube:00222
+POST00223,facebook,FILM083,,brand,,2026-09-01 08:00:00,video,Cùng xem trailer của Mùa nước Phố Gốm.,highlight,synthetic:facebook:00223
+POST00224,tiktok,FILM084,,brand,,2026-09-02 08:00:00,video,Cùng bàn về Mùa nước Đồi Chè.,highlight,synthetic:tiktok:00224
+POST00225,youtube,FILM085,,brand,,2026-09-03 08:00:00,video,Cùng bàn về Mùa nước Làng Lụa.,highlight,synthetic:youtube:00225
+POST00226,facebook,FILM086,,brand,,2026-09-04 08:00:00,video,Cùng xem trailer của Mùa nước Bãi Sậy.,highlight,synthetic:facebook:00226
+POST00227,tiktok,FILM087,,brand,,2026-09-05 08:00:00,video,Cùng bàn về Mùa nước Cồn Xanh.,highlight,synthetic:tiktok:00227
+POST00228,youtube,FILM088,,brand,,2026-09-07 19:00:00,video,Cùng bàn về Mùa nước Thung Mơ.,highlight,synthetic:youtube:00228
+POST00229,facebook,FILM089,,brand,,2026-09-07 08:00:00,video,Cùng bàn về Mùa nước Đảo Ngọc.,highlight,synthetic:facebook:00229
+POST00230,tiktok,FILM090,,brand,,2026-09-08 08:00:00,video,Mời bạn xem trích đoạn từ Mùa nước Vườn Cau.,highlight,synthetic:tiktok:00230
+POST00231,youtube,FILM091,,brand,,2026-09-09 08:00:00,video,Cùng xem trailer của Mùa nước Cửa Lạch.,highlight,synthetic:youtube:00231
+POST00232,facebook,FILM092,,brand,,2026-09-10 08:00:00,video,Cùng bàn về Mùa nước Bến Đá.,highlight,synthetic:facebook:00232
+POST00233,tiktok,FILM093,,brand,,2026-09-11 08:00:00,video,Mời bạn xem trích đoạn từ Mùa nước Dốc Gió.,highlight,synthetic:tiktok:00233
+POST00234,youtube,FILM094,,brand,,2026-09-12 08:00:00,video,Cùng xem trailer của Mùa nước Rạch Dừa.,highlight,synthetic:youtube:00234
+POST00235,facebook,FILM095,,brand,,2026-09-13 08:00:00,video,Cùng xem trailer của Mùa nước Đầm Sen.,highlight,synthetic:facebook:00235
+POST00236,tiktok,FILM096,,brand,,2026-09-14 08:00:00,video,Cùng bàn về Mùa nước Suối Bạc.,highlight,synthetic:tiktok:00236
+POST00237,youtube,FILM097,,brand,,2026-09-15 08:00:00,video,Mời bạn xem trích đoạn từ Mùa nước Xóm Chài.,highlight,synthetic:youtube:00237
+POST00238,facebook,FILM098,,brand,,2026-09-16 08:00:00,video,Cùng bàn về Mùa nước Đồi Thông.,highlight,synthetic:facebook:00238
+POST00239,tiktok,FILM099,,brand,,2026-09-17 08:00:00,video,Cùng xem trailer của Mùa nước Cồn Mận.,highlight,synthetic:tiktok:00239
+POST00240,youtube,FILM100,,brand,,2026-09-18 08:00:00,video,Cùng bàn về Mùa nước Vịnh Trăng.,highlight,synthetic:youtube:00240
+POST00241,facebook,FILM101,,brand,,2026-09-19 08:00:00,video,Cùng xem trailer của Tiệm may Bến Mây.,highlight,synthetic:facebook:00241
+POST00242,tiktok,FILM102,,brand,,2026-09-20 08:00:00,video,Mời bạn xem trích đoạn từ Tiệm may Xóm Cát.,highlight,synthetic:tiktok:00242
+POST00243,youtube,FILM103,,brand,,2026-09-21 08:00:00,video,Cùng xem trailer của Tiệm may Phố Gốm.,highlight,synthetic:youtube:00243
+POST00244,facebook,FILM104,,brand,,2026-09-01 08:00:00,video,Cùng bàn về Tiệm may Đồi Chè.,highlight,synthetic:facebook:00244
+POST00245,tiktok,FILM105,,brand,,2026-09-02 08:00:00,video,Cùng xem trailer của Tiệm may Làng Lụa.,highlight,synthetic:tiktok:00245
+POST00246,youtube,FILM106,,brand,,2026-09-03 08:00:00,video,Cùng xem trailer của Tiệm may Bãi Sậy.,highlight,synthetic:youtube:00246
+POST00247,facebook,FILM107,,brand,,2026-09-04 08:00:00,video,Cùng bàn về Tiệm may Cồn Xanh.,highlight,synthetic:facebook:00247
+POST00248,tiktok,FILM108,,brand,,2026-09-05 08:00:00,video,Cùng xem trailer của Tiệm may Thung Mơ.,highlight,synthetic:tiktok:00248
+POST00249,youtube,FILM109,,brand,,2026-09-06 08:00:00,video,Mời bạn xem trích đoạn từ Tiệm may Đảo Ngọc.,highlight,synthetic:youtube:00249
+POST00250,facebook,FILM110,,brand,,2026-09-08 19:00:00,video,Cùng bàn về Tiệm may Vườn Cau.,highlight,synthetic:facebook:00250
+POST00251,tiktok,FILM111,,brand,,2026-09-08 08:00:00,video,Mời bạn xem trích đoạn từ Tiệm may Cửa Lạch.,highlight,synthetic:tiktok:00251
+POST00252,youtube,FILM112,,brand,,2026-09-09 08:00:00,video,Cùng xem trailer của Tiệm may Bến Đá.,highlight,synthetic:youtube:00252
+POST00253,facebook,FILM113,,brand,,2026-09-10 08:00:00,video,Mời bạn xem trích đoạn từ Tiệm may Dốc Gió.,highlight,synthetic:facebook:00253
+POST00254,tiktok,FILM114,,brand,,2026-09-11 08:00:00,video,Mời bạn xem trích đoạn từ Tiệm may Rạch Dừa.,highlight,synthetic:tiktok:00254
+POST00255,youtube,FILM115,,brand,,2026-09-12 08:00:00,video,Cùng bàn về Tiệm may Đầm Sen.,highlight,synthetic:youtube:00255
+POST00256,facebook,FILM116,,brand,,2026-09-13 08:00:00,video,Mời bạn xem trích đoạn từ Tiệm may Suối Bạc.,highlight,synthetic:facebook:00256
+POST00257,tiktok,FILM117,,brand,,2026-09-14 08:00:00,video,Cùng bàn về Tiệm may Xóm Chài.,highlight,synthetic:tiktok:00257
+POST00258,youtube,FILM118,,brand,,2026-09-15 08:00:00,video,Mời bạn xem trích đoạn từ Tiệm may Đồi Thông.,highlight,synthetic:youtube:00258
+POST00259,facebook,FILM119,,brand,,2026-09-16 08:00:00,video,Cùng xem trailer của Tiệm may Cồn Mận.,highlight,synthetic:facebook:00259
+POST00260,tiktok,FILM120,,brand,,2026-09-17 08:00:00,video,Mời bạn xem trích đoạn từ Tiệm may Vịnh Trăng.,highlight,synthetic:tiktok:00260
+POST00261,youtube,FILM121,,brand,,2026-09-18 08:00:00,video,Cùng bàn về Hộp nhạc Bến Mây.,highlight,synthetic:youtube:00261
+POST00262,facebook,FILM122,,brand,,2026-09-19 08:00:00,video,Cùng xem trailer của Hộp nhạc Xóm Cát.,highlight,synthetic:facebook:00262
+POST00263,tiktok,FILM123,,brand,,2026-09-20 08:00:00,video,Mời bạn xem trích đoạn từ Hộp nhạc Phố Gốm.,highlight,synthetic:tiktok:00263
+POST00264,youtube,FILM124,,brand,,2026-09-21 08:00:00,video,Mời bạn xem trích đoạn từ Hộp nhạc Đồi Chè.,highlight,synthetic:youtube:00264
+POST00265,facebook,FILM125,,brand,,2026-09-01 08:00:00,video,Cùng xem trailer của Hộp nhạc Làng Lụa.,highlight,synthetic:facebook:00265
+POST00266,tiktok,FILM126,,brand,,2026-09-02 08:00:00,video,Mời bạn xem trích đoạn từ Hộp nhạc Bãi Sậy.,highlight,synthetic:tiktok:00266
+POST00267,youtube,FILM127,,brand,,2026-09-03 08:00:00,video,Cùng bàn về Hộp nhạc Cồn Xanh.,highlight,synthetic:youtube:00267
+POST00268,facebook,FILM128,,brand,,2026-09-04 08:00:00,video,Mời bạn xem trích đoạn từ Hộp nhạc Thung Mơ.,highlight,synthetic:facebook:00268
+POST00269,tiktok,FILM129,,brand,,2026-09-05 08:00:00,video,Cùng bàn về Hộp nhạc Đảo Ngọc.,highlight,synthetic:tiktok:00269
+POST00270,youtube,FILM130,,brand,,2026-09-06 08:00:00,video,Cùng xem trailer của Hộp nhạc Vườn Cau.,highlight,synthetic:youtube:00270
+POST00271,facebook,FILM131,,brand,,2026-09-07 08:00:00,video,Cùng xem trailer của Hộp nhạc Cửa Lạch.,highlight,synthetic:facebook:00271
+POST00272,tiktok,FILM132,,brand,,2026-09-08 08:00:00,video,Cùng bàn về Hộp nhạc Bến Đá.,highlight,synthetic:tiktok:00272
+POST00273,youtube,FILM133,,brand,,2026-09-09 08:00:00,video,Cùng xem trailer của Hộp nhạc Dốc Gió.,highlight,synthetic:youtube:00273
+POST00274,facebook,FILM134,,brand,,2026-09-10 08:00:00,video,Cùng xem trailer của Hộp nhạc Rạch Dừa.,highlight,synthetic:facebook:00274
+POST00275,tiktok,FILM135,,brand,,2026-09-11 08:00:00,video,Cùng xem trailer của Hộp nhạc Đầm Sen.,highlight,synthetic:tiktok:00275
+POST00276,youtube,FILM136,,brand,,2026-09-12 08:00:00,video,Cùng xem trailer của Hộp nhạc Suối Bạc.,highlight,synthetic:youtube:00276
+POST00277,facebook,FILM137,,brand,,2026-09-13 08:00:00,video,Cùng bàn về Hộp nhạc Xóm Chài.,highlight,synthetic:facebook:00277
+POST00278,tiktok,FILM138,,brand,,2026-09-14 08:00:00,video,Cùng xem trailer của Hộp nhạc Đồi Thông.,highlight,synthetic:tiktok:00278
+POST00279,youtube,FILM139,,brand,,2026-09-15 08:00:00,video,Mời bạn xem trích đoạn từ Hộp nhạc Cồn Mận.,highlight,synthetic:youtube:00279
+POST00280,facebook,FILM140,,brand,,2026-09-16 08:00:00,video,Cùng bàn về Hộp nhạc Vịnh Trăng.,highlight,synthetic:facebook:00280
+POST00281,tiktok,FILM141,,brand,,2026-09-17 08:00:00,video,Cùng xem trailer của Bí mật Bến Mây.,highlight,synthetic:tiktok:00281
+POST00282,youtube,FILM142,,brand,,2026-09-18 08:00:00,video,Mời bạn xem trích đoạn từ Bí mật Xóm Cát.,highlight,synthetic:youtube:00282
+POST00283,facebook,FILM143,,brand,,2026-09-20 19:00:00,video,Mời bạn xem trích đoạn từ Bí mật Phố Gốm.,highlight,synthetic:facebook:00283
+POST00284,tiktok,FILM144,,brand,,2026-09-20 08:00:00,video,Cùng xem trailer của Bí mật Đồi Chè.,highlight,synthetic:tiktok:00284
+POST00285,youtube,FILM145,,brand,,2026-09-21 08:00:00,video,Cùng xem trailer của Bí mật Làng Lụa.,highlight,synthetic:youtube:00285
+POST00286,facebook,FILM146,,brand,,2026-09-01 08:00:00,video,Cùng bàn về Bí mật Bãi Sậy.,highlight,synthetic:facebook:00286
+POST00287,tiktok,FILM147,,brand,,2026-09-02 08:00:00,video,Cùng bàn về Bí mật Cồn Xanh.,highlight,synthetic:tiktok:00287
+POST00288,youtube,FILM148,,brand,,2026-09-03 08:00:00,video,Cùng xem trailer của Bí mật Thung Mơ.,highlight,synthetic:youtube:00288
+POST00289,facebook,FILM149,,brand,,2026-09-04 08:00:00,video,Mời bạn xem trích đoạn từ Bí mật Đảo Ngọc.,highlight,synthetic:facebook:00289
+POST00290,tiktok,FILM150,,brand,,2026-09-05 08:00:00,video,Cùng xem trailer của Bí mật Vườn Cau.,highlight,synthetic:tiktok:00290
+POST00291,youtube,FILM151,,brand,,2026-09-09 19:00:00,video,Mời bạn xem trích đoạn từ Bí mật Cửa Lạch.,highlight,synthetic:youtube:00291
+POST00292,facebook,FILM152,,brand,,2026-09-07 08:00:00,video,Cùng xem trailer của Bí mật Bến Đá.,highlight,synthetic:facebook:00292
+POST00293,tiktok,FILM153,,brand,,2026-09-08 08:00:00,video,Cùng xem trailer của Bí mật Dốc Gió.,highlight,synthetic:tiktok:00293
+POST00294,youtube,FILM154,,brand,,2026-09-09 08:00:00,video,Cùng xem trailer của Bí mật Rạch Dừa.,highlight,synthetic:youtube:00294
+POST00295,facebook,FILM155,,brand,,2026-09-10 08:00:00,video,Cùng xem trailer của Bí mật Đầm Sen.,highlight,synthetic:facebook:00295
+POST00296,tiktok,FILM156,,brand,,2026-09-11 08:00:00,video,Mời bạn xem trích đoạn từ Bí mật Suối Bạc.,highlight,synthetic:tiktok:00296
+POST00297,youtube,FILM157,,brand,,2026-09-12 08:00:00,video,Mời bạn xem trích đoạn từ Bí mật Xóm Chài.,highlight,synthetic:youtube:00297
+POST00298,facebook,FILM158,,brand,,2026-09-13 08:00:00,video,Mời bạn xem trích đoạn từ Bí mật Đồi Thông.,highlight,synthetic:facebook:00298
+POST00299,tiktok,FILM159,,brand,,2026-09-14 08:00:00,video,Cùng bàn về Bí mật Cồn Mận.,highlight,synthetic:tiktok:00299
+POST00300,youtube,FILM160,,brand,,2026-09-15 08:00:00,video,Cùng xem trailer của Bí mật Vịnh Trăng.,highlight,synthetic:youtube:00300
+POST00301,facebook,FILM161,,brand,,2026-09-16 08:00:00,video,Mời bạn xem trích đoạn từ Chuyến xe Bến Mây.,highlight,synthetic:facebook:00301
+POST00302,tiktok,FILM162,,brand,,2026-09-17 08:00:00,video,Mời bạn xem trích đoạn từ Chuyến xe Xóm Cát.,highlight,synthetic:tiktok:00302
+POST00303,youtube,FILM163,,brand,,2026-09-18 08:00:00,video,Cùng xem trailer của Chuyến xe Phố Gốm.,highlight,synthetic:youtube:00303
+POST00304,facebook,FILM164,,brand,,2026-09-19 08:00:00,video,Cùng bàn về Chuyến xe Đồi Chè.,highlight,synthetic:facebook:00304
+POST00305,tiktok,FILM165,,brand,,2026-09-20 08:00:00,video,Cùng bàn về Chuyến xe Làng Lụa.,highlight,synthetic:tiktok:00305
+POST00306,youtube,FILM166,,brand,,2026-09-21 08:00:00,video,Cùng bàn về Chuyến xe Bãi Sậy.,highlight,synthetic:youtube:00306
+POST00307,facebook,FILM167,,brand,,2026-09-04 19:00:00,video,Cùng bàn về Chuyến xe Cồn Xanh.,highlight,synthetic:facebook:00307
+POST00308,tiktok,FILM168,,brand,,2026-09-02 08:00:00,video,Cùng bàn về Chuyến xe Thung Mơ.,highlight,synthetic:tiktok:00308
+POST00309,youtube,FILM169,,brand,,2026-09-03 08:00:00,video,Mời bạn xem trích đoạn từ Chuyến xe Đảo Ngọc.,highlight,synthetic:youtube:00309
+POST00310,facebook,FILM170,,brand,,2026-09-04 08:00:00,video,Cùng bàn về Chuyến xe Vườn Cau.,highlight,synthetic:facebook:00310
+POST00311,tiktok,FILM171,,brand,,2026-09-05 08:00:00,video,Cùng bàn về Chuyến xe Cửa Lạch.,highlight,synthetic:tiktok:00311
+POST00312,youtube,FILM172,,brand,,2026-09-06 08:00:00,video,Cùng bàn về Chuyến xe Bến Đá.,highlight,synthetic:youtube:00312
+POST00313,facebook,FILM173,,brand,,2026-09-07 08:00:00,video,Cùng bàn về Chuyến xe Dốc Gió.,highlight,synthetic:facebook:00313
+POST00314,tiktok,FILM174,,brand,,2026-09-10 19:00:00,video,Cùng bàn về Chuyến xe Rạch Dừa.,highlight,synthetic:tiktok:00314
+POST00315,youtube,FILM175,,brand,,2026-09-09 08:00:00,video,Mời bạn xem trích đoạn từ Chuyến xe Đầm Sen.,highlight,synthetic:youtube:00315
+POST00316,facebook,FILM176,,brand,,2026-09-10 08:00:00,video,Cùng xem trailer của Chuyến xe Suối Bạc.,highlight,synthetic:facebook:00316
+POST00317,tiktok,FILM177,,brand,,2026-09-11 08:00:00,video,Cùng bàn về Chuyến xe Xóm Chài.,highlight,synthetic:tiktok:00317
+POST00318,youtube,FILM178,,brand,,2026-09-12 08:00:00,video,Mời bạn xem trích đoạn từ Chuyến xe Đồi Thông.,highlight,synthetic:youtube:00318
+POST00319,facebook,FILM179,,brand,,2026-09-13 08:00:00,video,Cùng bàn về Chuyến xe Cồn Mận.,highlight,synthetic:facebook:00319
+POST00320,tiktok,FILM180,,brand,,2026-09-14 08:00:00,video,Cùng bàn về Chuyến xe Vịnh Trăng.,highlight,synthetic:tiktok:00320
+POST00321,youtube,FILM181,,brand,,2026-09-15 08:00:00,video,Cùng bàn về Ánh đèn Bến Mây.,highlight,synthetic:youtube:00321
+POST00322,facebook,FILM182,,brand,,2026-09-16 08:00:00,video,Cùng xem trailer của Ánh đèn Xóm Cát.,highlight,synthetic:facebook:00322
+POST00323,tiktok,FILM183,,brand,,2026-09-17 08:00:00,video,Cùng bàn về Ánh đèn Phố Gốm.,highlight,synthetic:tiktok:00323
+POST00324,youtube,FILM184,,brand,,2026-09-18 08:00:00,video,Cùng bàn về Ánh đèn Đồi Chè.,highlight,synthetic:youtube:00324
+POST00325,facebook,FILM185,,brand,,2026-09-19 08:00:00,video,Mời bạn xem trích đoạn từ Ánh đèn Làng Lụa.,highlight,synthetic:facebook:00325
+POST00326,tiktok,FILM186,,brand,,2026-09-20 08:00:00,video,Mời bạn xem trích đoạn từ Ánh đèn Bãi Sậy.,highlight,synthetic:tiktok:00326
+POST00327,youtube,FILM187,,brand,,2026-09-24 19:00:00,video,Cùng bàn về Ánh đèn Cồn Xanh.,highlight,synthetic:youtube:00327
+POST00328,facebook,FILM188,,brand,,2026-09-01 08:00:00,video,Cùng xem trailer của Ánh đèn Thung Mơ.,highlight,synthetic:facebook:00328
+POST00329,tiktok,FILM189,,brand,,2026-09-02 08:00:00,video,Mời bạn xem trích đoạn từ Ánh đèn Đảo Ngọc.,highlight,synthetic:tiktok:00329
+POST00330,youtube,FILM190,,brand,,2026-09-03 08:00:00,video,Cùng bàn về Ánh đèn Vườn Cau.,highlight,synthetic:youtube:00330
+POST00331,facebook,FILM191,,brand,,2026-09-04 08:00:00,video,Mời bạn xem trích đoạn từ Ánh đèn Cửa Lạch.,highlight,synthetic:facebook:00331
+POST00332,tiktok,FILM192,,brand,,2026-09-08 19:00:00,video,Mời bạn xem trích đoạn từ Ánh đèn Bến Đá.,highlight,synthetic:tiktok:00332
+POST00333,youtube,FILM193,,brand,,2026-09-09 19:00:00,video,Mời bạn xem trích đoạn từ Ánh đèn Dốc Gió.,highlight,synthetic:youtube:00333
+POST00334,facebook,FILM194,,brand,,2026-09-07 08:00:00,video,Mời bạn xem trích đoạn từ Ánh đèn Rạch Dừa.,highlight,synthetic:facebook:00334
+POST00335,tiktok,FILM195,,brand,,2026-09-08 08:00:00,video,Mời bạn xem trích đoạn từ Ánh đèn Đầm Sen.,highlight,synthetic:tiktok:00335
+POST00336,youtube,FILM196,,brand,,2026-09-09 08:00:00,video,Cùng bàn về Ánh đèn Suối Bạc.,highlight,synthetic:youtube:00336
+POST00337,facebook,FILM197,,brand,,2026-09-10 08:00:00,video,Cùng xem trailer của Ánh đèn Xóm Chài.,highlight,synthetic:facebook:00337
+POST00338,tiktok,FILM198,,brand,,2026-09-11 08:00:00,video,Cùng xem trailer của Ánh đèn Đồi Thông.,highlight,synthetic:tiktok:00338
+POST00339,youtube,FILM199,,brand,,2026-09-12 08:00:00,video,Cùng bàn về Ánh đèn Cồn Mận.,highlight,synthetic:youtube:00339
+POST00340,facebook,FILM200,,brand,,2026-09-13 08:00:00,video,Cùng xem trailer của Ánh đèn Vịnh Trăng.,highlight,synthetic:facebook:00340
+POST00341,tiktok,FILM201,,brand,,2026-09-14 08:00:00,video,Mời bạn xem trích đoạn từ Cuộn phim Bến Mây.,highlight,synthetic:tiktok:00341
+POST00342,youtube,FILM202,,brand,,2026-09-15 08:00:00,video,Cùng xem trailer của Cuộn phim Xóm Cát.,highlight,synthetic:youtube:00342
+POST00343,facebook,FILM203,,brand,,2026-09-16 08:00:00,video,Cùng xem trailer của Cuộn phim Phố Gốm.,highlight,synthetic:facebook:00343
+POST00344,tiktok,FILM204,,brand,,2026-09-17 08:00:00,video,Cùng bàn về Cuộn phim Đồi Chè.,highlight,synthetic:tiktok:00344
+POST00345,youtube,FILM205,,brand,,2026-09-18 08:00:00,video,Cùng bàn về Cuộn phim Làng Lụa.,highlight,synthetic:youtube:00345
+POST00346,facebook,FILM206,,brand,,2026-09-19 08:00:00,video,Mời bạn xem trích đoạn từ Cuộn phim Bãi Sậy.,highlight,synthetic:facebook:00346
+POST00347,tiktok,FILM207,,brand,,2026-09-20 08:00:00,video,Cùng xem trailer của Cuộn phim Cồn Xanh.,highlight,synthetic:tiktok:00347
+POST00348,youtube,FILM208,,brand,,2026-09-21 08:00:00,video,Cùng bàn về Cuộn phim Thung Mơ.,highlight,synthetic:youtube:00348
+POST00349,facebook,FILM209,,brand,,2026-09-01 08:00:00,video,Mời bạn xem trích đoạn từ Cuộn phim Đảo Ngọc.,highlight,synthetic:facebook:00349
+POST00350,tiktok,FILM210,,brand,,2026-09-02 08:00:00,video,Mời bạn xem trích đoạn từ Cuộn phim Vườn Cau.,highlight,synthetic:tiktok:00350
+POST00351,youtube,FILM211,,brand,,2026-09-03 08:00:00,video,Mời bạn xem trích đoạn từ Cuộn phim Cửa Lạch.,highlight,synthetic:youtube:00351
+POST00352,facebook,FILM212,,brand,,2026-09-04 08:00:00,video,Mời bạn xem trích đoạn từ Cuộn phim Bến Đá.,highlight,synthetic:facebook:00352
+POST00353,tiktok,FILM213,,brand,,2026-09-05 08:00:00,video,Cùng bàn về Cuộn phim Dốc Gió.,highlight,synthetic:tiktok:00353
+POST00354,youtube,FILM214,,brand,,2026-09-06 08:00:00,video,Cùng xem trailer của Cuộn phim Rạch Dừa.,highlight,synthetic:youtube:00354
+POST00355,facebook,FILM215,,brand,,2026-09-07 08:00:00,video,Cùng bàn về Cuộn phim Đầm Sen.,highlight,synthetic:facebook:00355
+POST00356,tiktok,FILM216,,brand,,2026-09-08 08:00:00,video,Mời bạn xem trích đoạn từ Cuộn phim Suối Bạc.,highlight,synthetic:tiktok:00356
+POST00357,youtube,FILM217,,brand,,2026-09-09 19:00:00,video,Mời bạn xem trích đoạn từ Cuộn phim Xóm Chài.,highlight,synthetic:youtube:00357
+POST00358,facebook,FILM218,,brand,,2026-09-10 08:00:00,video,Cùng xem trailer của Cuộn phim Đồi Thông.,highlight,synthetic:facebook:00358
+POST00359,tiktok,FILM219,,brand,,2026-09-11 08:00:00,video,Cùng xem trailer của Cuộn phim Cồn Mận.,highlight,synthetic:tiktok:00359
+POST00360,youtube,FILM220,,brand,,2026-09-12 19:00:00,video,Cùng xem trailer của Cuộn phim Vịnh Trăng.,highlight,synthetic:youtube:00360
+POST00361,facebook,FILM221,,brand,,2026-09-13 08:00:00,video,Cùng bàn về Nhật ký Bến Mây.,highlight,synthetic:facebook:00361
+POST00362,tiktok,FILM222,,brand,,2026-09-14 08:00:00,video,Mời bạn xem trích đoạn từ Nhật ký Xóm Cát.,highlight,synthetic:tiktok:00362
+POST00363,youtube,FILM223,,brand,,2026-09-15 08:00:00,video,Cùng bàn về Nhật ký Phố Gốm.,highlight,synthetic:youtube:00363
+POST00364,facebook,FILM224,,brand,,2026-09-16 08:00:00,video,Mời bạn xem trích đoạn từ Nhật ký Đồi Chè.,highlight,synthetic:facebook:00364
+POST00365,tiktok,FILM225,,brand,,2026-09-18 19:00:00,video,Cùng bàn về Nhật ký Làng Lụa.,highlight,synthetic:tiktok:00365
+POST00366,youtube,FILM226,,brand,,2026-09-18 08:00:00,video,Cùng bàn về Nhật ký Bãi Sậy.,highlight,synthetic:youtube:00366
+POST00367,facebook,FILM227,,brand,,2026-09-19 08:00:00,video,Cùng xem trailer của Nhật ký Cồn Xanh.,highlight,synthetic:facebook:00367
+POST00368,tiktok,FILM228,,brand,,2026-09-20 08:00:00,video,Mời bạn xem trích đoạn từ Nhật ký Thung Mơ.,highlight,synthetic:tiktok:00368
+POST00369,youtube,FILM229,,brand,,2026-09-24 19:00:00,video,Cùng bàn về Nhật ký Đảo Ngọc.,highlight,synthetic:youtube:00369
+POST00370,facebook,FILM230,,brand,,2026-09-04 19:00:00,video,Cùng xem trailer của Nhật ký Vườn Cau.,highlight,synthetic:facebook:00370
+POST00371,tiktok,FILM231,,brand,,2026-09-02 08:00:00,video,Cùng bàn về Nhật ký Cửa Lạch.,highlight,synthetic:tiktok:00371
+POST00372,youtube,FILM232,,brand,,2026-09-03 08:00:00,video,Cùng bàn về Nhật ký Bến Đá.,highlight,synthetic:youtube:00372
+POST00373,facebook,FILM233,,brand,,2026-09-06 19:00:00,video,Cùng xem trailer của Nhật ký Dốc Gió.,highlight,synthetic:facebook:00373
+POST00374,tiktok,FILM234,,brand,,2026-09-05 08:00:00,video,Cùng xem trailer của Nhật ký Rạch Dừa.,highlight,synthetic:tiktok:00374
+POST00375,youtube,FILM235,,brand,,2026-09-06 08:00:00,video,Cùng xem trailer của Nhật ký Đầm Sen.,highlight,synthetic:youtube:00375
+POST00376,facebook,FILM236,,brand,,2026-09-07 08:00:00,video,Mời bạn xem trích đoạn từ Nhật ký Suối Bạc.,highlight,synthetic:facebook:00376
+POST00377,tiktok,FILM237,,brand,,2026-09-08 08:00:00,video,Cùng xem trailer của Nhật ký Xóm Chài.,highlight,synthetic:tiktok:00377
+POST00378,youtube,FILM238,,brand,,2026-09-09 08:00:00,video,Mời bạn xem trích đoạn từ Nhật ký Đồi Thông.,highlight,synthetic:youtube:00378
+POST00379,facebook,FILM239,,brand,,2026-09-10 08:00:00,video,Cùng xem trailer của Nhật ký Cồn Mận.,highlight,synthetic:facebook:00379
+POST00380,tiktok,FILM240,,brand,,2026-09-11 08:00:00,video,Cùng bàn về Nhật ký Vịnh Trăng.,highlight,synthetic:tiktok:00380
+POST00381,youtube,FILM241,,brand,,2026-09-12 08:00:00,video,Cùng bàn về Bản nhạc Bến Mây.,highlight,synthetic:youtube:00381
+POST00382,facebook,FILM242,,brand,,2026-09-13 08:00:00,video,Cùng bàn về Bản nhạc Xóm Cát.,highlight,synthetic:facebook:00382
+POST00383,tiktok,FILM243,,brand,,2026-09-14 08:00:00,video,Mời bạn xem trích đoạn từ Bản nhạc Phố Gốm.,highlight,synthetic:tiktok:00383
+POST00384,youtube,FILM244,,brand,,2026-09-15 19:00:00,video,Cùng xem trailer của Bản nhạc Đồi Chè.,highlight,synthetic:youtube:00384
+POST00385,facebook,FILM245,,brand,,2026-09-16 08:00:00,video,Mời bạn xem trích đoạn từ Bản nhạc Làng Lụa.,highlight,synthetic:facebook:00385
+POST00386,tiktok,FILM246,,brand,,2026-09-17 08:00:00,video,Cùng xem trailer của Bản nhạc Bãi Sậy.,highlight,synthetic:tiktok:00386
+POST00387,youtube,FILM247,,brand,,2026-09-18 08:00:00,video,Cùng xem trailer của Bản nhạc Cồn Xanh.,highlight,synthetic:youtube:00387
+POST00388,facebook,FILM248,,brand,,2026-09-19 08:00:00,video,Cùng bàn về Bản nhạc Thung Mơ.,highlight,synthetic:facebook:00388
+POST00389,tiktok,FILM249,,brand,,2026-09-20 08:00:00,video,Mời bạn xem trích đoạn từ Bản nhạc Đảo Ngọc.,highlight,synthetic:tiktok:00389
+POST00390,youtube,FILM250,,brand,,2026-09-21 08:00:00,video,Cùng bàn về Bản nhạc Vườn Cau.,highlight,synthetic:youtube:00390
+POST00391,facebook,FILM251,,brand,,2026-09-01 08:00:00,video,Cùng xem trailer của Bản nhạc Cửa Lạch.,highlight,synthetic:facebook:00391
+POST00392,tiktok,FILM252,,brand,,2026-09-02 08:00:00,video,Cùng bàn về Bản nhạc Bến Đá.,highlight,synthetic:tiktok:00392
+POST00393,youtube,FILM253,,brand,,2026-09-03 08:00:00,video,Cùng xem trailer của Bản nhạc Dốc Gió.,highlight,synthetic:youtube:00393
+POST00394,facebook,FILM254,,brand,,2026-09-04 08:00:00,video,Mời bạn xem trích đoạn từ Bản nhạc Rạch Dừa.,highlight,synthetic:facebook:00394
+POST00395,tiktok,FILM255,,brand,,2026-09-05 08:00:00,video,Cùng bàn về Bản nhạc Đầm Sen.,highlight,synthetic:tiktok:00395
+POST00396,youtube,FILM256,,brand,,2026-09-06 08:00:00,video,Cùng bàn về Bản nhạc Suối Bạc.,highlight,synthetic:youtube:00396
+POST00397,facebook,FILM257,,brand,,2026-09-07 08:00:00,video,Cùng bàn về Bản nhạc Xóm Chài.,highlight,synthetic:facebook:00397
+POST00398,tiktok,FILM258,,brand,,2026-09-08 08:00:00,video,Cùng bàn về Bản nhạc Đồi Thông.,highlight,synthetic:tiktok:00398
+POST00399,youtube,FILM259,,brand,,2026-09-09 08:00:00,video,Mời bạn xem trích đoạn từ Bản nhạc Cồn Mận.,highlight,synthetic:youtube:00399
+POST00400,facebook,FILM260,,brand,,2026-09-10 08:00:00,video,Mời bạn xem trích đoạn từ Bản nhạc Vịnh Trăng.,highlight,synthetic:facebook:00400
+POST00401,tiktok,FILM261,,brand,,2026-09-11 08:00:00,video,Cùng xem trailer của Chiếc cầu Bến Mây.,highlight,synthetic:tiktok:00401
+POST00402,youtube,FILM262,,brand,,2026-09-15 19:00:00,video,Cùng xem trailer của Chiếc cầu Xóm Cát.,highlight,synthetic:youtube:00402
+POST00403,facebook,FILM263,,brand,,2026-09-13 08:00:00,video,Mời bạn xem trích đoạn từ Chiếc cầu Phố Gốm.,highlight,synthetic:facebook:00403
+POST00404,tiktok,FILM264,,brand,,2026-09-14 08:00:00,video,Mời bạn xem trích đoạn từ Chiếc cầu Đồi Chè.,highlight,synthetic:tiktok:00404
+POST00405,youtube,FILM265,,brand,,2026-09-15 08:00:00,video,Cùng xem trailer của Chiếc cầu Làng Lụa.,highlight,synthetic:youtube:00405
+POST00406,facebook,FILM266,,brand,,2026-09-16 08:00:00,video,Cùng bàn về Chiếc cầu Bãi Sậy.,highlight,synthetic:facebook:00406
+POST00407,tiktok,FILM267,,brand,,2026-09-17 08:00:00,video,Mời bạn xem trích đoạn từ Chiếc cầu Cồn Xanh.,highlight,synthetic:tiktok:00407
+POST00408,youtube,FILM268,,brand,,2026-09-18 08:00:00,video,Cùng bàn về Chiếc cầu Thung Mơ.,highlight,synthetic:youtube:00408
+POST00409,facebook,FILM269,,brand,,2026-09-19 08:00:00,video,Cùng xem trailer của Chiếc cầu Đảo Ngọc.,highlight,synthetic:facebook:00409
+POST00410,tiktok,FILM270,,brand,,2026-09-20 08:00:00,video,Cùng xem trailer của Chiếc cầu Vườn Cau.,highlight,synthetic:tiktok:00410
+POST00411,youtube,FILM271,,brand,,2026-09-21 08:00:00,video,Mời bạn xem trích đoạn từ Chiếc cầu Cửa Lạch.,highlight,synthetic:youtube:00411
+POST00412,facebook,FILM272,,brand,,2026-09-01 08:00:00,video,Cùng xem trailer của Chiếc cầu Bến Đá.,highlight,synthetic:facebook:00412
+POST00413,tiktok,FILM273,,brand,,2026-09-02 08:00:00,video,Cùng bàn về Chiếc cầu Dốc Gió.,highlight,synthetic:tiktok:00413
+POST00414,youtube,FILM274,,brand,,2026-09-03 08:00:00,video,Cùng bàn về Chiếc cầu Rạch Dừa.,highlight,synthetic:youtube:00414
+POST00415,facebook,FILM275,,brand,,2026-09-04 08:00:00,video,Cùng xem trailer của Chiếc cầu Đầm Sen.,highlight,synthetic:facebook:00415
+POST00416,tiktok,FILM276,,brand,,2026-09-05 08:00:00,video,Cùng xem trailer của Chiếc cầu Suối Bạc.,highlight,synthetic:tiktok:00416
+POST00417,youtube,FILM277,,brand,,2026-09-06 19:00:00,video,Cùng bàn về Chiếc cầu Xóm Chài.,highlight,synthetic:youtube:00417
+POST00418,facebook,FILM278,,brand,,2026-09-07 08:00:00,video,Cùng xem trailer của Chiếc cầu Đồi Thông.,highlight,synthetic:facebook:00418
+POST00419,tiktok,FILM279,,brand,,2026-09-08 08:00:00,video,Cùng bàn về Chiếc cầu Cồn Mận.,highlight,synthetic:tiktok:00419
+POST00420,youtube,FILM280,,brand,,2026-09-09 08:00:00,video,Mời bạn xem trích đoạn từ Chiếc cầu Vịnh Trăng.,highlight,synthetic:youtube:00420
+POST00421,facebook,FILM281,,brand,,2026-09-10 08:00:00,video,Cùng xem trailer của Cuộc hẹn Bến Mây.,highlight,synthetic:facebook:00421
+POST00422,tiktok,FILM282,,brand,,2026-09-11 08:00:00,video,Mời bạn xem trích đoạn từ Cuộc hẹn Xóm Cát.,highlight,synthetic:tiktok:00422
+POST00423,youtube,FILM283,,brand,,2026-09-12 08:00:00,video,Cùng bàn về Cuộc hẹn Phố Gốm.,highlight,synthetic:youtube:00423
+POST00424,facebook,FILM284,,brand,,2026-09-13 08:00:00,video,Cùng xem trailer của Cuộc hẹn Đồi Chè.,highlight,synthetic:facebook:00424
+POST00425,tiktok,FILM285,,brand,,2026-09-14 08:00:00,video,Cùng bàn về Cuộc hẹn Làng Lụa.,highlight,synthetic:tiktok:00425
+POST00426,youtube,FILM286,,brand,,2026-09-15 08:00:00,video,Mời bạn xem trích đoạn từ Cuộc hẹn Bãi Sậy.,highlight,synthetic:youtube:00426
+POST00427,facebook,FILM287,,brand,,2026-09-16 08:00:00,video,Cùng bàn về Cuộc hẹn Cồn Xanh.,highlight,synthetic:facebook:00427
+POST00428,tiktok,FILM288,,brand,,2026-09-17 08:00:00,video,Mời bạn xem trích đoạn từ Cuộc hẹn Thung Mơ.,highlight,synthetic:tiktok:00428
+POST00429,youtube,FILM289,,brand,,2026-09-18 08:00:00,video,Cùng xem trailer của Cuộc hẹn Đảo Ngọc.,highlight,synthetic:youtube:00429
+POST00430,facebook,FILM290,,brand,,2026-09-19 08:00:00,video,Cùng xem trailer của Cuộc hẹn Vườn Cau.,highlight,synthetic:facebook:00430
+POST00431,tiktok,FILM291,,brand,,2026-09-20 08:00:00,video,Cùng bàn về Cuộc hẹn Cửa Lạch.,highlight,synthetic:tiktok:00431
+POST00432,youtube,FILM292,,brand,,2026-09-21 08:00:00,video,Cùng xem trailer của Cuộc hẹn Bến Đá.,highlight,synthetic:youtube:00432
+POST00433,facebook,FILM293,,brand,,2026-09-01 08:00:00,video,Cùng bàn về Cuộc hẹn Dốc Gió.,highlight,synthetic:facebook:00433
+POST00434,tiktok,FILM294,,brand,,2026-09-02 08:00:00,video,Cùng bàn về Cuộc hẹn Rạch Dừa.,highlight,synthetic:tiktok:00434
+POST00435,youtube,FILM295,,brand,,2026-09-03 08:00:00,video,Cùng bàn về Cuộc hẹn Đầm Sen.,highlight,synthetic:youtube:00435
+POST00436,facebook,FILM296,,brand,,2026-09-04 08:00:00,video,Cùng bàn về Cuộc hẹn Suối Bạc.,highlight,synthetic:facebook:00436
+POST00437,tiktok,FILM297,,brand,,2026-09-05 08:00:00,video,Cùng bàn về Cuộc hẹn Xóm Chài.,highlight,synthetic:tiktok:00437
+POST00438,youtube,FILM298,,brand,,2026-09-07 19:00:00,video,Cùng bàn về Cuộc hẹn Đồi Thông.,highlight,synthetic:youtube:00438
+POST00439,facebook,FILM299,,brand,,2026-09-07 08:00:00,video,Cùng bàn về Cuộc hẹn Cồn Mận.,highlight,synthetic:facebook:00439
+POST00440,tiktok,FILM300,,brand,,2026-09-08 08:00:00,video,Mời bạn xem trích đoạn từ Cuộc hẹn Vịnh Trăng.,highlight,synthetic:tiktok:00440
+POST00441,youtube,FILM301,,brand,,2026-09-09 08:00:00,video,Cùng xem trailer của Cánh diều Bến Mây.,highlight,synthetic:youtube:00441
+POST00442,facebook,FILM302,,brand,,2026-09-10 08:00:00,video,Cùng xem trailer của Cánh diều Xóm Cát.,highlight,synthetic:facebook:00442
+POST00443,tiktok,FILM303,,brand,,2026-09-11 08:00:00,video,Cùng xem trailer của Cánh diều Phố Gốm.,highlight,synthetic:tiktok:00443
+POST00444,youtube,FILM304,,brand,,2026-09-12 08:00:00,video,Cùng xem trailer của Cánh diều Đồi Chè.,highlight,synthetic:youtube:00444
+POST00445,facebook,FILM305,,brand,,2026-09-13 08:00:00,video,Cùng bàn về Cánh diều Làng Lụa.,highlight,synthetic:facebook:00445
+POST00446,tiktok,FILM306,,brand,,2026-09-14 08:00:00,video,Mời bạn xem trích đoạn từ Cánh diều Bãi Sậy.,highlight,synthetic:tiktok:00446
+POST00447,youtube,FILM307,,brand,,2026-09-15 08:00:00,video,Mời bạn xem trích đoạn từ Cánh diều Cồn Xanh.,highlight,synthetic:youtube:00447
+POST00448,facebook,FILM308,,brand,,2026-09-16 08:00:00,video,Cùng bàn về Cánh diều Thung Mơ.,highlight,synthetic:facebook:00448
+POST00449,tiktok,FILM309,,brand,,2026-09-17 08:00:00,video,Mời bạn xem trích đoạn từ Cánh diều Đảo Ngọc.,highlight,synthetic:tiktok:00449
+POST00450,youtube,FILM310,,brand,,2026-09-18 08:00:00,video,Cùng bàn về Cánh diều Vườn Cau.,highlight,synthetic:youtube:00450
+POST00451,facebook,FILM311,,brand,,2026-09-19 08:00:00,video,Mời bạn xem trích đoạn từ Cánh diều Cửa Lạch.,highlight,synthetic:facebook:00451
+POST00452,tiktok,FILM312,,brand,,2026-09-20 08:00:00,video,Cùng xem trailer của Cánh diều Bến Đá.,highlight,synthetic:tiktok:00452
+POST00453,youtube,FILM313,,brand,,2026-09-21 08:00:00,video,Mời bạn xem trích đoạn từ Cánh diều Dốc Gió.,highlight,synthetic:youtube:00453
+POST00454,facebook,FILM314,,brand,,2026-09-01 08:00:00,video,Mời bạn xem trích đoạn từ Cánh diều Rạch Dừa.,highlight,synthetic:facebook:00454
+POST00455,tiktok,FILM315,,brand,,2026-09-02 08:00:00,video,Mời bạn xem trích đoạn từ Cánh diều Đầm Sen.,highlight,synthetic:tiktok:00455
+POST00456,youtube,FILM316,,brand,,2026-09-03 08:00:00,video,Cùng xem trailer của Cánh diều Suối Bạc.,highlight,synthetic:youtube:00456
+POST00457,facebook,FILM317,,brand,,2026-09-04 08:00:00,video,Cùng bàn về Cánh diều Xóm Chài.,highlight,synthetic:facebook:00457
+POST00458,tiktok,FILM318,,brand,,2026-09-05 08:00:00,video,Cùng bàn về Cánh diều Đồi Thông.,highlight,synthetic:tiktok:00458
+POST00459,youtube,FILM319,,brand,,2026-09-06 08:00:00,video,Cùng xem trailer của Cánh diều Cồn Mận.,highlight,synthetic:youtube:00459
+POST00460,facebook,FILM320,,brand,,2026-09-07 08:00:00,video,Mời bạn xem trích đoạn từ Cánh diều Vịnh Trăng.,highlight,synthetic:facebook:00460
+POST00461,tiktok,FILM321,,brand,,2026-09-08 08:00:00,video,Cùng bàn về Quán nhỏ Bến Mây.,highlight,synthetic:tiktok:00461
+POST00462,youtube,FILM322,,brand,,2026-09-09 08:00:00,video,Cùng xem trailer của Quán nhỏ Xóm Cát.,highlight,synthetic:youtube:00462
+POST00463,facebook,FILM323,,brand,,2026-09-10 08:00:00,video,Mời bạn xem trích đoạn từ Quán nhỏ Phố Gốm.,highlight,synthetic:facebook:00463
+POST00464,tiktok,FILM324,,brand,,2026-09-11 08:00:00,video,Cùng bàn về Quán nhỏ Đồi Chè.,highlight,synthetic:tiktok:00464
+POST00465,youtube,FILM325,,brand,,2026-09-12 08:00:00,video,Mời bạn xem trích đoạn từ Quán nhỏ Làng Lụa.,highlight,synthetic:youtube:00465
+POST00466,facebook,FILM326,,brand,,2026-09-13 08:00:00,video,Cùng xem trailer của Quán nhỏ Bãi Sậy.,highlight,synthetic:facebook:00466
+POST00467,tiktok,FILM327,,brand,,2026-09-14 08:00:00,video,Cùng xem trailer của Quán nhỏ Cồn Xanh.,highlight,synthetic:tiktok:00467
+POST00468,youtube,FILM328,,brand,,2026-09-15 08:00:00,video,Cùng xem trailer của Quán nhỏ Thung Mơ.,highlight,synthetic:youtube:00468
+POST00469,facebook,FILM329,,brand,,2026-09-16 08:00:00,video,Cùng xem trailer của Quán nhỏ Đảo Ngọc.,highlight,synthetic:facebook:00469
+POST00470,tiktok,FILM330,,brand,,2026-09-17 08:00:00,video,Cùng bàn về Quán nhỏ Vườn Cau.,highlight,synthetic:tiktok:00470
+POST00471,youtube,FILM331,,brand,,2026-09-18 08:00:00,video,Mời bạn xem trích đoạn từ Quán nhỏ Cửa Lạch.,highlight,synthetic:youtube:00471
+POST00472,facebook,FILM332,,brand,,2026-09-19 19:00:00,video,Mời bạn xem trích đoạn từ Quán nhỏ Bến Đá.,highlight,synthetic:facebook:00472
+POST00473,tiktok,FILM333,,brand,,2026-09-20 08:00:00,video,Mời bạn xem trích đoạn từ Quán nhỏ Dốc Gió.,highlight,synthetic:tiktok:00473
+POST00474,youtube,FILM334,,brand,,2026-09-21 08:00:00,video,Cùng bàn về Quán nhỏ Rạch Dừa.,highlight,synthetic:youtube:00474
+POST00475,facebook,FILM335,,brand,,2026-09-01 08:00:00,video,Cùng bàn về Quán nhỏ Đầm Sen.,highlight,synthetic:facebook:00475
+POST00476,tiktok,FILM336,,brand,,2026-09-02 08:00:00,video,Cùng xem trailer của Quán nhỏ Suối Bạc.,highlight,synthetic:tiktok:00476
+POST00477,youtube,FILM337,,brand,,2026-09-03 08:00:00,video,Mời bạn xem trích đoạn từ Quán nhỏ Xóm Chài.,highlight,synthetic:youtube:00477
+POST00478,facebook,FILM338,,brand,,2026-09-04 08:00:00,video,Cùng bàn về Quán nhỏ Đồi Thông.,highlight,synthetic:facebook:00478
+POST00479,tiktok,FILM339,,brand,,2026-09-05 08:00:00,video,Mời bạn xem trích đoạn từ Quán nhỏ Cồn Mận.,highlight,synthetic:tiktok:00479
+POST00480,youtube,FILM340,,brand,,2026-09-06 08:00:00,video,Cùng xem trailer của Quán nhỏ Vịnh Trăng.,highlight,synthetic:youtube:00480
+POST00481,facebook,FILM341,,brand,,2026-09-07 08:00:00,video,Mời bạn xem trích đoạn từ Bức ảnh Bến Mây.,highlight,synthetic:facebook:00481
+POST00482,tiktok,FILM342,,brand,,2026-09-08 08:00:00,video,Cùng bàn về Bức ảnh Xóm Cát.,highlight,synthetic:tiktok:00482
+POST00483,youtube,FILM343,,brand,,2026-09-09 08:00:00,video,Cùng xem trailer của Bức ảnh Phố Gốm.,highlight,synthetic:youtube:00483
+POST00484,facebook,FILM344,,brand,,2026-09-10 08:00:00,video,Cùng xem trailer của Bức ảnh Đồi Chè.,highlight,synthetic:facebook:00484
+POST00485,tiktok,FILM345,,brand,,2026-09-11 08:00:00,video,Cùng xem trailer của Bức ảnh Làng Lụa.,highlight,synthetic:tiktok:00485
+POST00486,youtube,FILM346,,brand,,2026-09-12 08:00:00,video,Cùng bàn về Bức ảnh Bãi Sậy.,highlight,synthetic:youtube:00486
+POST00487,facebook,FILM347,,brand,,2026-09-13 08:00:00,video,Cùng xem trailer của Bức ảnh Cồn Xanh.,highlight,synthetic:facebook:00487
+POST00488,tiktok,FILM348,,brand,,2026-09-14 08:00:00,video,Cùng xem trailer của Bức ảnh Thung Mơ.,highlight,synthetic:tiktok:00488
+POST00489,youtube,FILM349,,brand,,2026-09-15 08:00:00,video,Cùng xem trailer của Bức ảnh Đảo Ngọc.,highlight,synthetic:youtube:00489
+POST00490,facebook,FILM350,,brand,,2026-09-16 08:00:00,video,Mời bạn xem trích đoạn từ Bức ảnh Vườn Cau.,highlight,synthetic:facebook:00490
+POST00491,tiktok,FILM351,,brand,,2026-09-17 08:00:00,video,Cùng xem trailer của Bức ảnh Cửa Lạch.,highlight,synthetic:tiktok:00491
+POST00492,youtube,FILM352,,brand,,2026-09-18 08:00:00,video,Cùng xem trailer của Bức ảnh Bến Đá.,highlight,synthetic:youtube:00492
+POST00493,facebook,FILM353,,brand,,2026-09-19 08:00:00,video,Mời bạn xem trích đoạn từ Bức ảnh Dốc Gió.,highlight,synthetic:facebook:00493
+POST00494,tiktok,FILM354,,brand,,2026-09-20 08:00:00,video,Mời bạn xem trích đoạn từ Bức ảnh Rạch Dừa.,highlight,synthetic:tiktok:00494
+POST00495,youtube,FILM355,,brand,,2026-09-21 08:00:00,video,Cùng xem trailer của Bức ảnh Đầm Sen.,highlight,synthetic:youtube:00495
+POST00496,facebook,FILM356,,brand,,2026-09-01 08:00:00,video,Cùng xem trailer của Bức ảnh Suối Bạc.,highlight,synthetic:facebook:00496
+POST00497,tiktok,FILM357,,brand,,2026-09-02 08:00:00,video,Mời bạn xem trích đoạn từ Bức ảnh Xóm Chài.,highlight,synthetic:tiktok:00497
+POST00498,youtube,FILM358,,brand,,2026-09-03 19:00:00,video,Cùng xem trailer của Bức ảnh Đồi Thông.,highlight,synthetic:youtube:00498
+POST00499,facebook,FILM359,,brand,,2026-09-04 08:00:00,video,Cùng xem trailer của Bức ảnh Cồn Mận.,highlight,synthetic:facebook:00499
+POST00500,tiktok,FILM360,,brand,,2026-09-05 08:00:00,video,Mời bạn xem trích đoạn từ Bức ảnh Vịnh Trăng.,highlight,synthetic:tiktok:00500
+POST00501,youtube,FILM361,,brand,,2026-09-06 08:00:00,video,Mời bạn xem trích đoạn từ Người thợ Bến Mây.,highlight,synthetic:youtube:00501
+POST00502,facebook,FILM362,,brand,,2026-09-09 19:00:00,video,Mời bạn xem trích đoạn từ Người thợ Xóm Cát.,highlight,synthetic:facebook:00502
+POST00503,tiktok,FILM363,,brand,,2026-09-08 08:00:00,video,Mời bạn xem trích đoạn từ Người thợ Phố Gốm.,highlight,synthetic:tiktok:00503
+POST00504,youtube,FILM364,,brand,,2026-09-09 08:00:00,video,Cùng bàn về Người thợ Đồi Chè.,highlight,synthetic:youtube:00504
+POST00505,facebook,FILM365,,brand,,2026-09-10 08:00:00,video,Mời bạn xem trích đoạn từ Người thợ Làng Lụa.,highlight,synthetic:facebook:00505
+POST00506,tiktok,FILM366,,brand,,2026-09-11 08:00:00,video,Cùng bàn về Người thợ Bãi Sậy.,highlight,synthetic:tiktok:00506
+POST00507,youtube,FILM367,,brand,,2026-09-12 08:00:00,video,Cùng bàn về Người thợ Cồn Xanh.,highlight,synthetic:youtube:00507
+POST00508,facebook,FILM368,,brand,,2026-09-13 08:00:00,video,Mời bạn xem trích đoạn từ Người thợ Thung Mơ.,highlight,synthetic:facebook:00508
+POST00509,tiktok,FILM369,,brand,,2026-09-14 08:00:00,video,Cùng bàn về Người thợ Đảo Ngọc.,highlight,synthetic:tiktok:00509
+POST00510,youtube,FILM370,,brand,,2026-09-15 08:00:00,video,Cùng bàn về Người thợ Vườn Cau.,highlight,synthetic:youtube:00510
+POST00511,facebook,FILM371,,brand,,2026-09-16 08:00:00,video,Mời bạn xem trích đoạn từ Người thợ Cửa Lạch.,highlight,synthetic:facebook:00511
+POST00512,tiktok,FILM372,,brand,,2026-09-17 08:00:00,video,Cùng bàn về Người thợ Bến Đá.,highlight,synthetic:tiktok:00512
+POST00513,youtube,FILM373,,brand,,2026-09-19 19:00:00,video,Cùng xem trailer của Người thợ Dốc Gió.,highlight,synthetic:youtube:00513
+POST00514,facebook,FILM374,,brand,,2026-09-19 08:00:00,video,Cùng xem trailer của Người thợ Rạch Dừa.,highlight,synthetic:facebook:00514
+POST00515,tiktok,FILM375,,brand,,2026-09-20 08:00:00,video,Cùng xem trailer của Người thợ Đầm Sen.,highlight,synthetic:tiktok:00515
+POST00516,youtube,FILM376,,brand,,2026-09-21 08:00:00,video,Cùng bàn về Người thợ Suối Bạc.,highlight,synthetic:youtube:00516
+POST00517,facebook,FILM377,,brand,,2026-09-01 08:00:00,video,Cùng bàn về Người thợ Xóm Chài.,highlight,synthetic:facebook:00517
+POST00518,tiktok,FILM378,,brand,,2026-09-02 08:00:00,video,Mời bạn xem trích đoạn từ Người thợ Đồi Thông.,highlight,synthetic:tiktok:00518
+POST00519,youtube,FILM379,,brand,,2026-09-03 08:00:00,video,Cùng bàn về Người thợ Cồn Mận.,highlight,synthetic:youtube:00519
+POST00520,facebook,FILM380,,brand,,2026-09-04 08:00:00,video,Cùng bàn về Người thợ Vịnh Trăng.,highlight,synthetic:facebook:00520
+POST00521,tiktok,FILM381,,brand,,2026-09-05 08:00:00,video,Cùng xem trailer của Giấc mơ Bến Mây.,highlight,synthetic:tiktok:00521
+POST00522,youtube,FILM382,,brand,,2026-09-08 19:00:00,video,Cùng bàn về Giấc mơ Xóm Cát.,highlight,synthetic:youtube:00522
+POST00523,facebook,FILM383,,brand,,2026-09-07 08:00:00,video,Cùng xem trailer của Giấc mơ Phố Gốm.,highlight,synthetic:facebook:00523
+POST00524,tiktok,FILM384,,brand,,2026-09-08 08:00:00,video,Cùng xem trailer của Giấc mơ Đồi Chè.,highlight,synthetic:tiktok:00524
+POST00525,youtube,FILM385,,brand,,2026-09-09 08:00:00,video,Mời bạn xem trích đoạn từ Giấc mơ Làng Lụa.,highlight,synthetic:youtube:00525
+POST00526,facebook,FILM386,,brand,,2026-09-10 08:00:00,video,Mời bạn xem trích đoạn từ Giấc mơ Bãi Sậy.,highlight,synthetic:facebook:00526
+POST00527,tiktok,FILM387,,brand,,2026-09-11 08:00:00,video,Cùng xem trailer của Giấc mơ Cồn Xanh.,highlight,synthetic:tiktok:00527
+POST00528,youtube,FILM388,,brand,,2026-09-12 08:00:00,video,Mời bạn xem trích đoạn từ Giấc mơ Thung Mơ.,highlight,synthetic:youtube:00528
+POST00529,facebook,FILM389,,brand,,2026-09-13 08:00:00,video,Cùng xem trailer của Giấc mơ Đảo Ngọc.,highlight,synthetic:facebook:00529
+POST00530,tiktok,FILM390,,brand,,2026-09-14 08:00:00,video,Cùng bàn về Giấc mơ Vườn Cau.,highlight,synthetic:tiktok:00530
+POST00531,youtube,FILM391,,brand,,2026-09-17 19:00:00,video,Mời bạn xem trích đoạn từ Giấc mơ Cửa Lạch.,highlight,synthetic:youtube:00531
+POST00532,facebook,FILM392,,brand,,2026-09-16 08:00:00,video,Cùng xem trailer của Giấc mơ Bến Đá.,highlight,synthetic:facebook:00532
+POST00533,tiktok,FILM393,,brand,,2026-09-17 08:00:00,video,Cùng xem trailer của Giấc mơ Dốc Gió.,highlight,synthetic:tiktok:00533
+POST00534,youtube,FILM394,,brand,,2026-09-18 08:00:00,video,Cùng xem trailer của Giấc mơ Rạch Dừa.,highlight,synthetic:youtube:00534
+POST00535,facebook,FILM395,,brand,,2026-09-19 08:00:00,video,Cùng bàn về Giấc mơ Đầm Sen.,highlight,synthetic:facebook:00535
+POST00536,tiktok,FILM396,,brand,,2026-09-20 08:00:00,video,Cùng xem trailer của Giấc mơ Suối Bạc.,highlight,synthetic:tiktok:00536
+POST00537,youtube,FILM397,,brand,,2026-09-21 08:00:00,video,Cùng xem trailer của Giấc mơ Xóm Chài.,highlight,synthetic:youtube:00537
+POST00538,facebook,FILM398,,brand,,2026-09-01 08:00:00,video,Cùng xem trailer của Giấc mơ Đồi Thông.,highlight,synthetic:facebook:00538
+POST00539,tiktok,FILM399,,brand,,2026-09-02 08:00:00,video,Cùng bàn về Giấc mơ Cồn Mận.,highlight,synthetic:tiktok:00539
+POST00540,youtube,FILM400,,brand,,2026-09-04 19:00:00,video,Cùng xem trailer của Giấc mơ Vịnh Trăng.,highlight,synthetic:youtube:00540
+POST00541,facebook,FILM401,,brand,,2026-09-07 19:00:00,video,Cùng xem trailer của Phiên chợ Bến Mây.,highlight,synthetic:facebook:00541
+POST00542,tiktok,FILM402,,brand,,2026-09-05 08:00:00,video,Cùng xem trailer của Phiên chợ Xóm Cát.,highlight,synthetic:tiktok:00542
+POST00543,youtube,FILM403,,brand,,2026-09-06 08:00:00,video,Cùng xem trailer của Phiên chợ Phố Gốm.,highlight,synthetic:youtube:00543
+POST00544,facebook,FILM404,,brand,,2026-09-07 08:00:00,video,Cùng bàn về Phiên chợ Đồi Chè.,highlight,synthetic:facebook:00544
+POST00545,tiktok,FILM405,,brand,,2026-09-08 08:00:00,video,Cùng bàn về Phiên chợ Làng Lụa.,highlight,synthetic:tiktok:00545
+POST00546,youtube,FILM406,,brand,,2026-09-12 19:00:00,video,Cùng xem trailer của Phiên chợ Bãi Sậy.,highlight,synthetic:youtube:00546
+POST00547,facebook,FILM407,,brand,,2026-09-10 08:00:00,video,Cùng xem trailer của Phiên chợ Cồn Xanh.,highlight,synthetic:facebook:00547
+POST00548,tiktok,FILM408,,brand,,2026-09-11 08:00:00,video,Cùng bàn về Phiên chợ Thung Mơ.,highlight,synthetic:tiktok:00548
+POST00549,youtube,FILM409,,brand,,2026-09-12 08:00:00,video,Cùng xem trailer của Phiên chợ Đảo Ngọc.,highlight,synthetic:youtube:00549
+POST00550,facebook,FILM410,,brand,,2026-09-13 08:00:00,video,Mời bạn xem trích đoạn từ Phiên chợ Vườn Cau.,highlight,synthetic:facebook:00550
+POST00551,tiktok,FILM411,,brand,,2026-09-14 08:00:00,video,Cùng xem trailer của Phiên chợ Cửa Lạch.,highlight,synthetic:tiktok:00551
+POST00552,youtube,FILM412,,brand,,2026-09-15 08:00:00,video,Mời bạn xem trích đoạn từ Phiên chợ Bến Đá.,highlight,synthetic:youtube:00552
+POST00553,facebook,FILM413,,brand,,2026-09-16 08:00:00,video,Cùng xem trailer của Phiên chợ Dốc Gió.,highlight,synthetic:facebook:00553
+POST00554,tiktok,FILM414,,brand,,2026-09-17 08:00:00,video,Cùng xem trailer của Phiên chợ Rạch Dừa.,highlight,synthetic:tiktok:00554
+POST00555,youtube,FILM415,,brand,,2026-09-18 08:00:00,video,Mời bạn xem trích đoạn từ Phiên chợ Đầm Sen.,highlight,synthetic:youtube:00555
+POST00556,facebook,FILM416,,brand,,2026-09-19 08:00:00,video,Cùng bàn về Phiên chợ Suối Bạc.,highlight,synthetic:facebook:00556
+POST00557,tiktok,FILM417,,brand,,2026-09-20 08:00:00,video,Cùng xem trailer của Phiên chợ Xóm Chài.,highlight,synthetic:tiktok:00557
+POST00558,youtube,FILM418,,brand,,2026-09-21 08:00:00,video,Cùng xem trailer của Phiên chợ Đồi Thông.,highlight,synthetic:youtube:00558
+POST00559,facebook,FILM419,,brand,,2026-09-01 08:00:00,video,Cùng xem trailer của Phiên chợ Cồn Mận.,highlight,synthetic:facebook:00559
+POST00560,tiktok,FILM420,,brand,,2026-09-02 08:00:00,video,Mời bạn xem trích đoạn từ Phiên chợ Vịnh Trăng.,highlight,synthetic:tiktok:00560
+POST00561,youtube,FILM421,,brand,,2026-09-03 08:00:00,video,Cùng bàn về Vệt nắng Bến Mây.,highlight,synthetic:youtube:00561
+POST00562,facebook,FILM422,,brand,,2026-09-04 08:00:00,video,Mời bạn xem trích đoạn từ Vệt nắng Xóm Cát.,highlight,synthetic:facebook:00562
+POST00563,tiktok,FILM423,,brand,,2026-09-05 08:00:00,video,Cùng bàn về Vệt nắng Phố Gốm.,highlight,synthetic:tiktok:00563
+POST00564,youtube,FILM424,,brand,,2026-09-07 19:00:00,video,Cùng xem trailer của Vệt nắng Đồi Chè.,highlight,synthetic:youtube:00564
+POST00565,facebook,FILM425,,brand,,2026-09-07 08:00:00,video,Cùng xem trailer của Vệt nắng Làng Lụa.,highlight,synthetic:facebook:00565
+POST00566,tiktok,FILM426,,brand,,2026-09-08 08:00:00,video,Mời bạn xem trích đoạn từ Vệt nắng Bãi Sậy.,highlight,synthetic:tiktok:00566
+POST00567,youtube,FILM427,,brand,,2026-09-09 08:00:00,video,Mời bạn xem trích đoạn từ Vệt nắng Cồn Xanh.,highlight,synthetic:youtube:00567
+POST00568,facebook,FILM428,,brand,,2026-09-10 08:00:00,video,Mời bạn xem trích đoạn từ Vệt nắng Thung Mơ.,highlight,synthetic:facebook:00568
+POST00569,tiktok,FILM429,,brand,,2026-09-11 08:00:00,video,Mời bạn xem trích đoạn từ Vệt nắng Đảo Ngọc.,highlight,synthetic:tiktok:00569
+POST00570,youtube,FILM430,,brand,,2026-09-12 08:00:00,video,Mời bạn xem trích đoạn từ Vệt nắng Vườn Cau.,highlight,synthetic:youtube:00570
+POST00571,facebook,FILM431,,brand,,2026-09-13 08:00:00,video,Cùng bàn về Vệt nắng Cửa Lạch.,highlight,synthetic:facebook:00571
+POST00572,tiktok,FILM432,,brand,,2026-09-14 08:00:00,video,Cùng xem trailer của Vệt nắng Bến Đá.,highlight,synthetic:tiktok:00572
+POST00573,youtube,FILM433,,brand,,2026-09-15 08:00:00,video,Cùng xem trailer của Vệt nắng Dốc Gió.,highlight,synthetic:youtube:00573
+POST00574,facebook,FILM434,,brand,,2026-09-16 08:00:00,video,Cùng bàn về Vệt nắng Rạch Dừa.,highlight,synthetic:facebook:00574
+POST00575,tiktok,FILM435,,brand,,2026-09-17 08:00:00,video,Cùng bàn về Vệt nắng Đầm Sen.,highlight,synthetic:tiktok:00575
+POST00576,youtube,FILM436,,brand,,2026-09-18 08:00:00,video,Cùng xem trailer của Vệt nắng Suối Bạc.,highlight,synthetic:youtube:00576
+POST00577,facebook,FILM437,,brand,,2026-09-19 08:00:00,video,Cùng bàn về Vệt nắng Xóm Chài.,highlight,synthetic:facebook:00577
+POST00578,tiktok,FILM438,,brand,,2026-09-21 19:00:00,video,Mời bạn xem trích đoạn từ Vệt nắng Đồi Thông.,highlight,synthetic:tiktok:00578
+POST00579,youtube,FILM439,,brand,,2026-09-21 08:00:00,video,Cùng bàn về Vệt nắng Cồn Mận.,highlight,synthetic:youtube:00579
+POST00580,facebook,FILM440,,brand,,2026-09-01 08:00:00,video,Cùng xem trailer của Vệt nắng Vịnh Trăng.,highlight,synthetic:facebook:00580
+POST00581,tiktok,FILM441,,brand,,2026-09-02 08:00:00,video,Mời bạn xem trích đoạn từ Mảnh ghép Bến Mây.,highlight,synthetic:tiktok:00581
+POST00582,youtube,FILM442,,brand,,2026-09-03 19:00:00,video,Mời bạn xem trích đoạn từ Mảnh ghép Xóm Cát.,highlight,synthetic:youtube:00582
+POST00583,facebook,FILM443,,brand,,2026-09-04 08:00:00,video,Cùng xem trailer của Mảnh ghép Phố Gốm.,highlight,synthetic:facebook:00583
+POST00584,tiktok,FILM444,,brand,,2026-09-05 08:00:00,video,Cùng xem trailer của Mảnh ghép Đồi Chè.,highlight,synthetic:tiktok:00584
+POST00585,youtube,FILM445,,brand,,2026-09-06 08:00:00,video,Mời bạn xem trích đoạn từ Mảnh ghép Làng Lụa.,highlight,synthetic:youtube:00585
+POST00586,facebook,FILM446,,brand,,2026-09-07 08:00:00,video,Mời bạn xem trích đoạn từ Mảnh ghép Bãi Sậy.,highlight,synthetic:facebook:00586
+POST00587,tiktok,FILM447,,brand,,2026-09-08 08:00:00,video,Mời bạn xem trích đoạn từ Mảnh ghép Cồn Xanh.,highlight,synthetic:tiktok:00587
+POST00588,youtube,FILM448,,brand,,2026-09-09 08:00:00,video,Mời bạn xem trích đoạn từ Mảnh ghép Thung Mơ.,highlight,synthetic:youtube:00588
+POST00589,facebook,FILM449,,brand,,2026-09-10 08:00:00,video,Cùng bàn về Mảnh ghép Đảo Ngọc.,highlight,synthetic:facebook:00589
+POST00590,tiktok,FILM450,,brand,,2026-09-11 08:00:00,video,Cùng xem trailer của Mảnh ghép Vườn Cau.,highlight,synthetic:tiktok:00590
+POST00591,youtube,FILM451,,brand,,2026-09-12 08:00:00,video,Cùng xem trailer của Mảnh ghép Cửa Lạch.,highlight,synthetic:youtube:00591
+POST00592,facebook,FILM452,,brand,,2026-09-13 08:00:00,video,Cùng xem trailer của Mảnh ghép Bến Đá.,highlight,synthetic:facebook:00592
+POST00593,tiktok,FILM453,,brand,,2026-09-14 08:00:00,video,Cùng xem trailer của Mảnh ghép Dốc Gió.,highlight,synthetic:tiktok:00593
+POST00594,youtube,FILM454,,brand,,2026-09-15 08:00:00,video,Cùng xem trailer của Mảnh ghép Rạch Dừa.,highlight,synthetic:youtube:00594
+POST00595,facebook,FILM455,,brand,,2026-09-16 08:00:00,video,Cùng bàn về Mảnh ghép Đầm Sen.,highlight,synthetic:facebook:00595
+POST00596,tiktok,FILM456,,brand,,2026-09-17 08:00:00,video,Cùng bàn về Mảnh ghép Suối Bạc.,highlight,synthetic:tiktok:00596
+POST00597,youtube,FILM457,,brand,,2026-09-18 08:00:00,video,Mời bạn xem trích đoạn từ Mảnh ghép Xóm Chài.,highlight,synthetic:youtube:00597
+POST00598,facebook,FILM458,,brand,,2026-09-19 08:00:00,video,Cùng bàn về Mảnh ghép Đồi Thông.,highlight,synthetic:facebook:00598
+POST00599,tiktok,FILM459,,brand,,2026-09-20 08:00:00,video,Cùng xem trailer của Mảnh ghép Cồn Mận.,highlight,synthetic:tiktok:00599
+POST00600,youtube,FILM460,,brand,,2026-09-21 08:00:00,video,Cùng xem trailer của Mảnh ghép Vịnh Trăng.,highlight,synthetic:youtube:00600
+POST00601,facebook,FILM461,,brand,,2026-09-01 08:00:00,video,Cùng bàn về Dấu chân Bến Mây.,highlight,synthetic:facebook:00601
+POST00602,tiktok,FILM462,,brand,,2026-09-02 08:00:00,video,Cùng bàn về Dấu chân Xóm Cát.,highlight,synthetic:tiktok:00602
+POST00603,youtube,FILM463,,brand,,2026-09-03 08:00:00,video,Cùng xem trailer của Dấu chân Phố Gốm.,highlight,synthetic:youtube:00603
+POST00604,facebook,FILM464,,brand,,2026-09-04 08:00:00,video,Cùng bàn về Dấu chân Đồi Chè.,highlight,synthetic:facebook:00604
+POST00605,tiktok,FILM465,,brand,,2026-09-05 08:00:00,video,Cùng bàn về Dấu chân Làng Lụa.,highlight,synthetic:tiktok:00605
+POST00606,youtube,FILM466,,brand,,2026-09-06 08:00:00,video,Cùng xem trailer của Dấu chân Bãi Sậy.,highlight,synthetic:youtube:00606
+POST00607,facebook,FILM467,,brand,,2026-09-07 08:00:00,video,Cùng bàn về Dấu chân Cồn Xanh.,highlight,synthetic:facebook:00607
+POST00608,tiktok,FILM468,,brand,,2026-09-08 08:00:00,video,Mời bạn xem trích đoạn từ Dấu chân Thung Mơ.,highlight,synthetic:tiktok:00608
+POST00609,youtube,FILM469,,brand,,2026-09-09 08:00:00,video,Cùng xem trailer của Dấu chân Đảo Ngọc.,highlight,synthetic:youtube:00609
+POST00610,facebook,FILM470,,brand,,2026-09-10 08:00:00,video,Cùng xem trailer của Dấu chân Vườn Cau.,highlight,synthetic:facebook:00610
+POST00611,tiktok,FILM471,,brand,,2026-09-11 08:00:00,video,Cùng bàn về Dấu chân Cửa Lạch.,highlight,synthetic:tiktok:00611
+POST00612,youtube,FILM472,,brand,,2026-09-12 08:00:00,video,Mời bạn xem trích đoạn từ Dấu chân Bến Đá.,highlight,synthetic:youtube:00612
+POST00613,facebook,FILM473,,brand,,2026-09-13 08:00:00,video,Cùng bàn về Dấu chân Dốc Gió.,highlight,synthetic:facebook:00613
+POST00614,tiktok,FILM474,,brand,,2026-09-14 08:00:00,video,Cùng bàn về Dấu chân Rạch Dừa.,highlight,synthetic:tiktok:00614
+POST00615,youtube,FILM475,,brand,,2026-09-15 08:00:00,video,Mời bạn xem trích đoạn từ Dấu chân Đầm Sen.,highlight,synthetic:youtube:00615
+POST00616,facebook,FILM476,,brand,,2026-09-16 08:00:00,video,Cùng bàn về Dấu chân Suối Bạc.,highlight,synthetic:facebook:00616
+POST00617,tiktok,FILM477,,brand,,2026-09-17 08:00:00,video,Mời bạn xem trích đoạn từ Dấu chân Xóm Chài.,highlight,synthetic:tiktok:00617
+POST00618,youtube,FILM478,,brand,,2026-09-18 08:00:00,video,Cùng xem trailer của Dấu chân Đồi Thông.,highlight,synthetic:youtube:00618
+POST00619,facebook,FILM479,,brand,,2026-09-19 08:00:00,video,Cùng xem trailer của Dấu chân Cồn Mận.,highlight,synthetic:facebook:00619
+POST00620,tiktok,FILM480,,brand,,2026-09-20 08:00:00,video,Cùng bàn về Dấu chân Vịnh Trăng.,highlight,synthetic:tiktok:00620
+POST00621,youtube,FILM481,,brand,,2026-09-21 08:00:00,video,Cùng xem trailer của Tiếng hát Bến Mây.,highlight,synthetic:youtube:00621
+POST00622,facebook,FILM482,,brand,,2026-09-01 08:00:00,video,Cùng xem trailer của Tiếng hát Xóm Cát.,highlight,synthetic:facebook:00622
+POST00623,tiktok,FILM483,,brand,,2026-09-02 08:00:00,video,Cùng xem trailer của Tiếng hát Phố Gốm.,highlight,synthetic:tiktok:00623
+POST00624,youtube,FILM484,,brand,,2026-09-03 08:00:00,video,Cùng xem trailer của Tiếng hát Đồi Chè.,highlight,synthetic:youtube:00624
+POST00625,facebook,FILM485,,brand,,2026-09-04 08:00:00,video,Mời bạn xem trích đoạn từ Tiếng hát Làng Lụa.,highlight,synthetic:facebook:00625
+POST00626,tiktok,FILM486,,brand,,2026-09-06 19:00:00,video,Mời bạn xem trích đoạn từ Tiếng hát Bãi Sậy.,highlight,synthetic:tiktok:00626
+POST00627,youtube,FILM487,,brand,,2026-09-06 08:00:00,video,Cùng xem trailer của Tiếng hát Cồn Xanh.,highlight,synthetic:youtube:00627
+POST00628,facebook,FILM488,,brand,,2026-09-07 08:00:00,video,Mời bạn xem trích đoạn từ Tiếng hát Thung Mơ.,highlight,synthetic:facebook:00628
+POST00629,tiktok,FILM489,,brand,,2026-09-08 08:00:00,video,Cùng xem trailer của Tiếng hát Đảo Ngọc.,highlight,synthetic:tiktok:00629
+POST00630,youtube,FILM490,,brand,,2026-09-09 08:00:00,video,Cùng bàn về Tiếng hát Vườn Cau.,highlight,synthetic:youtube:00630
+POST00631,facebook,FILM491,,brand,,2026-09-10 08:00:00,video,Mời bạn xem trích đoạn từ Tiếng hát Cửa Lạch.,highlight,synthetic:facebook:00631
+POST00632,tiktok,FILM492,,brand,,2026-09-11 08:00:00,video,Mời bạn xem trích đoạn từ Tiếng hát Bến Đá.,highlight,synthetic:tiktok:00632
+POST00633,youtube,FILM493,,brand,,2026-09-12 08:00:00,video,Cùng xem trailer của Tiếng hát Dốc Gió.,highlight,synthetic:youtube:00633
+POST00634,facebook,FILM494,,brand,,2026-09-13 08:00:00,video,Cùng xem trailer của Tiếng hát Rạch Dừa.,highlight,synthetic:facebook:00634
+POST00635,tiktok,FILM495,,brand,,2026-09-14 08:00:00,video,Cùng bàn về Tiếng hát Đầm Sen.,highlight,synthetic:tiktok:00635
+POST00636,youtube,FILM496,,brand,,2026-09-15 08:00:00,video,Mời bạn xem trích đoạn từ Tiếng hát Suối Bạc.,highlight,synthetic:youtube:00636
+POST00637,facebook,FILM497,,brand,,2026-09-16 08:00:00,video,Mời bạn xem trích đoạn từ Tiếng hát Xóm Chài.,highlight,synthetic:facebook:00637
+POST00638,tiktok,FILM498,,brand,,2026-09-17 08:00:00,video,Cùng xem trailer của Tiếng hát Đồi Thông.,highlight,synthetic:tiktok:00638
+POST00639,youtube,FILM499,,brand,,2026-09-18 08:00:00,video,Cùng bàn về Tiếng hát Cồn Mận.,highlight,synthetic:youtube:00639
+POST00640,facebook,FILM500,,brand,,2026-09-19 08:00:00,video,Cùng xem trailer của Tiếng hát Vịnh Trăng.,highlight,synthetic:facebook:00640
+POST00641,tiktok,FILM501,,brand,,2026-09-20 08:00:00,video,Mời bạn xem trích đoạn từ Bản vẽ Bến Mây.,highlight,synthetic:tiktok:00641
+POST00642,youtube,FILM502,,brand,,2026-09-21 08:00:00,video,Mời bạn xem trích đoạn từ Bản vẽ Xóm Cát.,highlight,synthetic:youtube:00642
+POST00643,facebook,FILM503,,brand,,2026-09-01 08:00:00,video,Mời bạn xem trích đoạn từ Bản vẽ Phố Gốm.,highlight,synthetic:facebook:00643
+POST00644,tiktok,FILM504,,brand,,2026-09-02 08:00:00,video,Cùng xem trailer của Bản vẽ Đồi Chè.,highlight,synthetic:tiktok:00644
+POST00645,youtube,FILM505,,brand,,2026-09-03 08:00:00,video,Cùng bàn về Bản vẽ Làng Lụa.,highlight,synthetic:youtube:00645
+POST00646,facebook,FILM506,,brand,,2026-09-04 08:00:00,video,Cùng bàn về Bản vẽ Bãi Sậy.,highlight,synthetic:facebook:00646
+POST00647,tiktok,FILM507,,brand,,2026-09-05 08:00:00,video,Cùng bàn về Bản vẽ Cồn Xanh.,highlight,synthetic:tiktok:00647
+POST00648,youtube,FILM508,,brand,,2026-09-06 08:00:00,video,Cùng bàn về Bản vẽ Thung Mơ.,highlight,synthetic:youtube:00648
+POST00649,facebook,FILM509,,brand,,2026-09-07 08:00:00,video,Cùng xem trailer của Bản vẽ Đảo Ngọc.,highlight,synthetic:facebook:00649
+POST00650,tiktok,FILM510,,brand,,2026-09-08 08:00:00,video,Cùng xem trailer của Bản vẽ Vườn Cau.,highlight,synthetic:tiktok:00650
+POST00651,youtube,FILM511,,brand,,2026-09-09 08:00:00,video,Cùng xem trailer của Bản vẽ Cửa Lạch.,highlight,synthetic:youtube:00651
+POST00652,facebook,FILM512,,brand,,2026-09-10 08:00:00,video,Cùng xem trailer của Bản vẽ Bến Đá.,highlight,synthetic:facebook:00652
+POST00653,tiktok,FILM513,,brand,,2026-09-11 08:00:00,video,Cùng bàn về Bản vẽ Dốc Gió.,highlight,synthetic:tiktok:00653
+POST00654,youtube,FILM514,,brand,,2026-09-12 08:00:00,video,Mời bạn xem trích đoạn từ Bản vẽ Rạch Dừa.,highlight,synthetic:youtube:00654
+POST00655,facebook,FILM515,,brand,,2026-09-13 08:00:00,video,Cùng xem trailer của Bản vẽ Đầm Sen.,highlight,synthetic:facebook:00655
+POST00656,tiktok,FILM516,,brand,,2026-09-14 08:00:00,video,Mời bạn xem trích đoạn từ Bản vẽ Suối Bạc.,highlight,synthetic:tiktok:00656
+POST00657,youtube,FILM517,,brand,,2026-09-15 08:00:00,video,Cùng xem trailer của Bản vẽ Xóm Chài.,highlight,synthetic:youtube:00657
+POST00658,facebook,FILM518,,brand,,2026-09-16 08:00:00,video,Mời bạn xem trích đoạn từ Bản vẽ Đồi Thông.,highlight,synthetic:facebook:00658
+POST00659,tiktok,FILM519,,brand,,2026-09-17 08:00:00,video,Cùng bàn về Bản vẽ Cồn Mận.,highlight,synthetic:tiktok:00659
+POST00660,youtube,FILM520,,brand,,2026-09-18 08:00:00,video,Cùng xem trailer của Bản vẽ Vịnh Trăng.,highlight,synthetic:youtube:00660
+POST00661,facebook,FILM521,,brand,,2026-09-19 08:00:00,video,Cùng xem trailer của Đường về Bến Mây.,highlight,synthetic:facebook:00661
+POST00662,tiktok,FILM522,,brand,,2026-09-20 08:00:00,video,Mời bạn xem trích đoạn từ Đường về Xóm Cát.,highlight,synthetic:tiktok:00662
+POST00663,youtube,FILM523,,brand,,2026-09-21 08:00:00,video,Mời bạn xem trích đoạn từ Đường về Phố Gốm.,highlight,synthetic:youtube:00663
+POST00664,facebook,FILM524,,brand,,2026-09-01 08:00:00,video,Cùng xem trailer của Đường về Đồi Chè.,highlight,synthetic:facebook:00664
+POST00665,tiktok,FILM525,,brand,,2026-09-02 08:00:00,video,Cùng bàn về Đường về Làng Lụa.,highlight,synthetic:tiktok:00665
+POST00666,youtube,FILM526,,brand,,2026-09-03 08:00:00,video,Cùng xem trailer của Đường về Bãi Sậy.,highlight,synthetic:youtube:00666
+POST00667,facebook,FILM527,,brand,,2026-09-04 08:00:00,video,Cùng xem trailer của Đường về Cồn Xanh.,highlight,synthetic:facebook:00667
+POST00668,tiktok,FILM528,,brand,,2026-09-05 08:00:00,video,Mời bạn xem trích đoạn từ Đường về Thung Mơ.,highlight,synthetic:tiktok:00668
+POST00669,youtube,FILM529,,brand,,2026-09-06 08:00:00,video,Mời bạn xem trích đoạn từ Đường về Đảo Ngọc.,highlight,synthetic:youtube:00669
+POST00670,facebook,FILM530,,brand,,2026-09-07 08:00:00,video,Cùng xem trailer của Đường về Vườn Cau.,highlight,synthetic:facebook:00670
+POST00671,tiktok,FILM531,,brand,,2026-09-08 08:00:00,video,Cùng xem trailer của Đường về Cửa Lạch.,highlight,synthetic:tiktok:00671
+POST00672,youtube,FILM532,,brand,,2026-09-09 08:00:00,video,Cùng bàn về Đường về Bến Đá.,highlight,synthetic:youtube:00672
+POST00673,facebook,FILM533,,brand,,2026-09-10 08:00:00,video,Cùng bàn về Đường về Dốc Gió.,highlight,synthetic:facebook:00673
+POST00674,tiktok,FILM534,,brand,,2026-09-11 08:00:00,video,Mời bạn xem trích đoạn từ Đường về Rạch Dừa.,highlight,synthetic:tiktok:00674
+POST00675,youtube,FILM535,,brand,,2026-09-12 08:00:00,video,Cùng xem trailer của Đường về Đầm Sen.,highlight,synthetic:youtube:00675
+POST00676,facebook,FILM536,,brand,,2026-09-13 08:00:00,video,Mời bạn xem trích đoạn từ Đường về Suối Bạc.,highlight,synthetic:facebook:00676
+POST00677,tiktok,FILM537,,brand,,2026-09-14 08:00:00,video,Cùng bàn về Đường về Xóm Chài.,highlight,synthetic:tiktok:00677
+POST00678,youtube,FILM538,,brand,,2026-09-15 08:00:00,video,Mời bạn xem trích đoạn từ Đường về Đồi Thông.,highlight,synthetic:youtube:00678
+POST00679,facebook,FILM539,,brand,,2026-09-16 08:00:00,video,Mời bạn xem trích đoạn từ Đường về Cồn Mận.,highlight,synthetic:facebook:00679
+POST00680,tiktok,FILM540,,brand,,2026-09-19 19:00:00,video,Cùng xem trailer của Đường về Vịnh Trăng.,highlight,synthetic:tiktok:00680
